@@ -18,6 +18,13 @@ dist/
 *.md
 !README.md
 IMP.txt
+*.pdf
+
+# Claude Code team tooling: skill and agent files ARE tracked (no secrets,
+# no open-vulnerability details in them). Personal settings stay local.
+!.claude/agents/*.md
+!.claude/skills/**/SKILL.md
+.claude/settings.local.json
 
 # OS
 .DS_Store
