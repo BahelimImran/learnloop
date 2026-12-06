@@ -1,0 +1,12 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 5180,
+    // Fail instead of silently moving to another port: the backend's CORS
+    // FRONTEND_ORIGIN only allows http://localhost:5180.
+    strictPort: true,
+  },
+});

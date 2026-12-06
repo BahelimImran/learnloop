@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# Environment files (keep only the *.example templates)
+.env.*
+!.env.example
+
+# Private notes: every .md file except README.md stays local
+*.md
+!README.md
+IMP.txt
+
+# OS
+.DS_Store

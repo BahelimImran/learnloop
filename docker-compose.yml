@@ -1,0 +1,41 @@
+# Project name keeps containers, network and volume namespaced away from other projects.
+name: learnloop
+
+services:
+  learn-loop-db:
+    image: postgres:16-alpine
+    container_name: learnloop-db
+    environment:
+      POSTGRES_USER: learnloop_user
+      POSTGRES_PASSWORD: learnloop_pass
+      POSTGRES_DB: learnloop_db
+    # Non-default host port, bound to localhost only, so it never clashes with
+    # a local Postgres or another project's database on 5432.
+    ports:
+      - "127.0.0.1:5440:5432"
+    volumes:
+      - learnloop_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U learnloop_user -d learnloop_db"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Optional: the backend normally runs locally in a venv.
+  # Start it in Docker with: docker compose --profile full up -d --build
+  learn-loop-backend:
+    build: ./backend
+    container_name: learnloop-backend
+    profiles: ["full"]
+    depends_on:
+      learn-loop-db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://learnloop_user:learnloop_pass@learn-loop-db:5432/learnloop_db
+      SECRET_KEY: ${SECRET_KEY:-dev-only-change-me}
+      FRONTEND_ORIGIN: http://localhost:5180
+    ports:
+      - "127.0.0.1:8010:8000"
+
+volumes:
+  learnloop_pg_data:
