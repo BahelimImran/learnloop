@@ -1,12 +1,14 @@
+// Use case 14: JOIN CLASS (Student) - class cards show the grade (Use case 13)
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../api";
+import api, { getErrorMessage } from "../api";
 
 export default function StudentDashboard() {
   const navigate = useNavigate();
   const [classes, setClasses] = useState([]);
   const [tests, setTests] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState("");
   const [showJoinForm, setShowJoinForm] = useState(false);
   const [joinCode, setJoinCode] = useState("");
   const [error, setError] = useState("");
@@ -14,6 +16,7 @@ export default function StudentDashboard() {
 
   async function loadAll() {
     setLoading(true);
+    setLoadError("");
     try {
       const [classesRes, testsRes] = await Promise.all([
         api.get("/student/classes"),
@@ -21,6 +24,8 @@ export default function StudentDashboard() {
       ]);
       setClasses(classesRes.data);
       setTests(testsRes.data);
+    } catch (err) {
+      setLoadError(getErrorMessage(err, "Couldn't load your tests and classes."));
     } finally {
       setLoading(false);
     }
@@ -41,7 +46,7 @@ export default function StudentDashboard() {
       setShowJoinForm(false);
       loadAll();
     } catch (err) {
-      setError(err.response?.data?.detail || "That join code didn't work.");
+      setError(getErrorMessage(err, "That join code didn't work."));
     } finally {
       setSubmitting(false);
     }
@@ -62,7 +67,16 @@ export default function StudentDashboard() {
 
       {loading && <div className="center-loading">Loading...</div>}
 
-      {!loading && tests.length === 0 && (
+      {!loading && loadError && (
+        <div className="alert alert-error">
+          {loadError}{" "}
+          <button className="btn btn-ghost" onClick={loadAll}>
+            Try again
+          </button>
+        </div>
+      )}
+
+      {!loading && !loadError && tests.length === 0 && (
         <div className="empty-state card">
           <p>No tests assigned yet. Once your teacher assigns one, it'll show up here.</p>
         </div>
@@ -102,11 +116,14 @@ export default function StudentDashboard() {
       )}
 
       <p className="page-eyebrow">My classes</p>
-      {!loading && classes.length === 0 && <p className="text-muted">You haven't joined any classes yet.</p>}
+      {!loading && !loadError && classes.length === 0 && (
+        <p className="text-muted">You haven't joined any classes yet.</p>
+      )}
       <div className="grid grid-2">
         {classes.map((c) => (
           <div key={c.id} className="card">
             <h3>{c.name}</h3>
+            {c.grade != null && <span className="tag">Class {c.grade}</span>}
           </div>
         ))}
       </div>

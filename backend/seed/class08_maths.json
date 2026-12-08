@@ -1,0 +1,22 @@
+{
+  "grade": 8,
+  "subject": {"slug": "maths", "name": "Mathematics", "sort_order": 1},
+  "source": "NCERT Ganita Prakash, Grade 8 (2025-26), Part 1 (ch. 1-7) and Part 2 (ch. 8-14, numbered on from Part 1)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "A Square and A Cube", "topics": []},
+    {"number": 2, "name": "Power Play", "topics": []},
+    {"number": 3, "name": "A Story of Numbers", "topics": []},
+    {"number": 4, "name": "Quadrilaterals", "topics": []},
+    {"number": 5, "name": "Number Play", "topics": []},
+    {"number": 6, "name": "We Distribute, Yet Things Multiply", "topics": []},
+    {"number": 7, "name": "Proportional Reasoning-1", "topics": []},
+    {"number": 8, "name": "Fractions in Disguise", "topics": []},
+    {"number": 9, "name": "The Baudhayana-Pythagoras Theorem", "topics": []},
+    {"number": 10, "name": "Proportional Reasoning-2", "topics": []},
+    {"number": 11, "name": "Exploring Some Geometric Themes", "topics": []},
+    {"number": 12, "name": "Tales by Dots and Lines", "topics": []},
+    {"number": 13, "name": "Algebra Play", "topics": []},
+    {"number": 14, "name": "Area", "topics": []}
+  ]
+}

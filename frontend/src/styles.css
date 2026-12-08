@@ -310,6 +310,13 @@ button {
   border: 1px solid #bfe1cd;
 }
 
+/* Neutral notice, e.g. "Only 4 questions match" (UC 23) */
+.alert-info {
+  background: #fdf3e2;
+  color: #7a4f12;
+  border: 1px solid #f3d7a6;
+}
+
 /* ---------- Page header ---------- */
 .page-header {
   display: flex;
@@ -504,6 +511,150 @@ table.data-table tr:last-child td {
   border-color: var(--pine);
 }
 
+/* ---------- Question bank: options, tags, stepper ---------- */
+fieldset.field {
+  border: none;
+  padding: 0;
+  margin: 0 0 18px;
+  min-width: 0;
+}
+
+.field legend {
+  display: block;
+  padding: 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+
+.option-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 12px;
+  margin-bottom: 8px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  font-size: 0.92rem;
+  list-style: none;
+}
+
+.option-row:last-child {
+  margin-bottom: 0;
+}
+
+.option-row > strong {
+  min-width: 1.4em;
+  color: var(--ink-soft);
+}
+
+.option-correct {
+  border-color: #bfe1cd;
+  background: #e7f2ea;
+  color: #1f6b46;
+}
+
+.option-correct > strong {
+  color: #1f6b46;
+}
+
+.option-wrong {
+  border-color: #f2c4bc;
+  background: #fbe9e6;
+  color: #a5352a;
+}
+
+.option-wrong > strong {
+  color: #a5352a;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  background: var(--sage-tint);
+  color: var(--pine);
+}
+
+.tag-easy {
+  background: #e2f0e6;
+  color: #1f6b46;
+}
+
+.tag-medium {
+  background: #fdf1dd;
+  color: #8a5a14;
+}
+
+.tag-hard {
+  background: #fbe9e6;
+  color: #a5352a;
+}
+
+.tag-source {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--ink-soft);
+}
+
+.stepper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  counter-reset: step;
+}
+
+.stepper li {
+  flex: 1;
+  min-width: 160px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  font-weight: 600;
+  counter-increment: step;
+}
+
+.stepper li::before {
+  content: counter(step);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--sage-tint);
+  color: var(--pine);
+  font-family: var(--font-display);
+}
+
+.stepper li.active {
+  border-color: var(--pine);
+  color: var(--ink);
+}
+
+.stepper li.active::before {
+  background: var(--pine);
+  color: white;
+}
+
+.stepper li.done::before {
+  content: "\2713";
+}
+
 /* ---------- Loop stepper (end-to-end story motif) ---------- */
 .loop-stepper {
   display: flex;
@@ -609,4 +760,161 @@ table.data-table tr:last-child td {
   width: 100%;
   max-width: 460px;
   box-shadow: var(--shadow);
+}
+
+/* ---------- Use case 22: own-question form (QuestionForm) ---------- */
+.modal-card-wide {
+  max-width: 720px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+}
+
+.field textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: var(--bg);
+  color: var(--ink);
+  resize: vertical;
+}
+
+.field textarea:focus {
+  outline: none;
+  border-color: var(--pine);
+  box-shadow: 0 0 0 3px rgba(31, 75, 64, 0.12);
+}
+
+.field-hint {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin: 6px 0 0;
+}
+
+.option-edit-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.option-edit-row input[type="radio"] {
+  width: auto;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.option-edit-row input[type="text"] {
+  flex: 1;
+}
+
+/* ---------- Use case 15/16: build a test, test cards, test page ---------- */
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.step-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.status-locked {
+  background: var(--sage-tint);
+  color: var(--pine);
+  border: 1px solid var(--border);
+}
+
+.status-unusable {
+  background: #fbe9e6;
+  color: #a5352a;
+  text-transform: none;
+}
+
+.question-number {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+
+.summary-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 18px;
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.summary-list dt {
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.summary-list dd {
+  margin: 0;
+}
+
+.summary-questions {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.summary-questions li {
+  margin-bottom: 6px;
+  white-space: pre-wrap;
+}
+
+.field-error {
+  color: #a5352a;
+  font-weight: 600;
+}
+
+/* ---------- Use case 33 / 6: teacher approval (AdminPanel rows, waiting page) ---------- */
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* btn-primary is full width by default (auth forms); keep it button-sized in action rows. */
+.row-actions .btn {
+  width: auto;
+  text-decoration: none;
+}
+
+.pending-card {
+  max-width: 640px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

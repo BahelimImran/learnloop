@@ -39,8 +39,10 @@ export function AuthProvider({ children }) {
   }
 
   // Use case 1: USER REGISTRATION
-  async function signup(email, password, role) {
-    return api.post("/auth/signup", { email, password, role });
+  // payload = { email, password, role } plus, for teachers only, { full_name, school_name, mobile }.
+  // The caller decides which keys to include; a student must not send the teacher keys at all.
+  async function signup(payload) {
+    return api.post("/auth/signup", payload);
   }
 
   // Use case 5: LOGOUT

@@ -1,0 +1,21 @@
+{
+  "grade": 8,
+  "subject": {"slug": "science", "name": "Science", "sort_order": 2},
+  "source": "NCERT Curiosity, Grade 8 (2025-26)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "Exploring the Investigative World of Science", "topics": []},
+    {"number": 2, "name": "The Invisible Living World: Beyond Our Naked Eye", "topics": []},
+    {"number": 3, "name": "Health: The Ultimate Treasure", "topics": []},
+    {"number": 4, "name": "Electricity: Magnetic and Heating Effects", "topics": []},
+    {"number": 5, "name": "Exploring Forces", "topics": []},
+    {"number": 6, "name": "Pressure, Winds, Storms, and Cyclones", "topics": []},
+    {"number": 7, "name": "Particulate Nature of Matter", "topics": []},
+    {"number": 8, "name": "Nature of Matter: Elements, Compounds, and Mixtures", "topics": []},
+    {"number": 9, "name": "The Amazing World of Solutes, Solvents, and Solutions", "topics": []},
+    {"number": 10, "name": "Light: Mirrors and Lenses", "topics": []},
+    {"number": 11, "name": "Keeping Time with the Skies", "topics": []},
+    {"number": 12, "name": "How Nature Works in Harmony", "topics": []},
+    {"number": 13, "name": "Our Home: Earth, a Unique Life Sustaining Planet", "topics": []}
+  ]
+}

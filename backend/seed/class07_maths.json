@@ -1,0 +1,23 @@
+{
+  "grade": 7,
+  "subject": {"slug": "maths", "name": "Mathematics", "sort_order": 1},
+  "source": "NCERT Ganita Prakash, Grade 7 (2025-26), Part 1 (ch. 1-8) and Part 2 (ch. 9-15, numbered on from Part 1)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "Large Numbers Around Us", "topics": []},
+    {"number": 2, "name": "Arithmetic Expressions", "topics": []},
+    {"number": 3, "name": "A Peek Beyond the Point", "topics": []},
+    {"number": 4, "name": "Expressions using Letter-Numbers", "topics": []},
+    {"number": 5, "name": "Parallel and Intersecting Lines", "topics": []},
+    {"number": 6, "name": "Number Play", "topics": []},
+    {"number": 7, "name": "A Tale of Three Intersecting Lines", "topics": []},
+    {"number": 8, "name": "Working with Fractions", "topics": []},
+    {"number": 9, "name": "Geometric Twins", "topics": []},
+    {"number": 10, "name": "Operations with Integers", "topics": []},
+    {"number": 11, "name": "Finding Common Ground", "topics": []},
+    {"number": 12, "name": "Another Peek Beyond the Point", "topics": []},
+    {"number": 13, "name": "Connecting the Dots", "topics": []},
+    {"number": 14, "name": "Constructions and Tilings", "topics": []},
+    {"number": 15, "name": "Finding the Unknown", "topics": []}
+  ]
+}

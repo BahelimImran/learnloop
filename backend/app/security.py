@@ -15,7 +15,12 @@ def hash_password(password: str) -> str:
 
 
 def verify_password(plain: str, hashed: str) -> bool:
-    return pwd_context.verify(plain, hashed)
+    # KNOWN_ISSUES #27: passlib raises ValueError on some inputs (e.g. NUL). A bad password
+    # must be "wrong", never a 500, or the response shows whether the email exists.
+    try:
+        return pwd_context.verify(plain, hashed)
+    except ValueError:
+        return False
 
 
 def create_access_token(subject: str, role: str) -> str:

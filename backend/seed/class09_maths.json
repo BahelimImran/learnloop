@@ -1,0 +1,20 @@
+{
+  "grade": 9,
+  "subject": {"slug": "maths", "name": "Mathematics", "sort_order": 1},
+  "source": "NCERT Mathematics, Class 9 (rationalised syllabus, 2023-24 onward)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "Number Systems", "topics": []},
+    {"number": 2, "name": "Polynomials", "topics": []},
+    {"number": 3, "name": "Coordinate Geometry", "topics": []},
+    {"number": 4, "name": "Linear Equations in Two Variables", "topics": []},
+    {"number": 5, "name": "Introduction to Euclid's Geometry", "topics": []},
+    {"number": 6, "name": "Lines and Angles", "topics": []},
+    {"number": 7, "name": "Triangles", "topics": []},
+    {"number": 8, "name": "Quadrilaterals", "topics": []},
+    {"number": 9, "name": "Circles", "topics": []},
+    {"number": 10, "name": "Heron's Formula", "topics": []},
+    {"number": 11, "name": "Surface Areas and Volumes", "topics": []},
+    {"number": 12, "name": "Statistics", "topics": []}
+  ]
+}

@@ -17,5 +17,10 @@ export default function ProtectedRoute({ children, allowedRoles }) {
     return <Navigate to="/dashboard" replace />;
   }
 
+  // Use case 6: RBAC - a teacher awaiting approval can't open teacher pages; /dashboard shows the waiting page
+  if (allowedRoles && allowedRoles.includes("teacher") && user.pending_approval) {
+    return <Navigate to="/dashboard" replace />;
+  }
+
   return children;
 }

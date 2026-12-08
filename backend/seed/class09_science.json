@@ -1,0 +1,20 @@
+{
+  "grade": 9,
+  "subject": {"slug": "science", "name": "Science", "sort_order": 2},
+  "source": "NCERT Science, Class 9 (rationalised syllabus, 2023-24 onward)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "Matter in Our Surroundings", "topics": []},
+    {"number": 2, "name": "Is Matter Around Us Pure?", "topics": []},
+    {"number": 3, "name": "Atoms and Molecules", "topics": []},
+    {"number": 4, "name": "Structure of the Atom", "topics": []},
+    {"number": 5, "name": "The Fundamental Unit of Life", "topics": []},
+    {"number": 6, "name": "Tissues", "topics": []},
+    {"number": 7, "name": "Motion", "topics": []},
+    {"number": 8, "name": "Force and Laws of Motion", "topics": []},
+    {"number": 9, "name": "Gravitation", "topics": []},
+    {"number": 10, "name": "Work and Energy", "topics": []},
+    {"number": 11, "name": "Sound", "topics": []},
+    {"number": 12, "name": "Improvement in Food Resources", "topics": []}
+  ]
+}

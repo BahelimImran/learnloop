@@ -1,0 +1,20 @@
+{
+  "grade": 7,
+  "subject": {"slug": "science", "name": "Science", "sort_order": 2},
+  "source": "NCERT Curiosity, Grade 7 (2025-26)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "The Ever-Evolving World of Science", "topics": []},
+    {"number": 2, "name": "Exploring Substances: Acidic, Basic, and Neutral", "topics": []},
+    {"number": 3, "name": "Electricity: Circuits and their Components", "topics": []},
+    {"number": 4, "name": "The World of Metals and Non-metals", "topics": []},
+    {"number": 5, "name": "Changes Around Us: Physical and Chemical", "topics": []},
+    {"number": 6, "name": "Adolescence: A Stage of Growth and Change", "topics": []},
+    {"number": 7, "name": "Heat Transfer in Nature", "topics": []},
+    {"number": 8, "name": "Measurement of Time and Motion", "topics": []},
+    {"number": 9, "name": "Life Processes in Animals", "topics": []},
+    {"number": 10, "name": "Life Processes in Plants", "topics": []},
+    {"number": 11, "name": "Light: Shadows and Reflections", "topics": []},
+    {"number": 12, "name": "Earth, Moon, and the Sun", "topics": []}
+  ]
+}

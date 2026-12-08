@@ -3,13 +3,14 @@ One-off helper to create the first admin account.
 Run from the backend/ folder with the virtualenv active:
 
     python create_admin.py admin@example.com StrongPass123
+
+The tables must already exist: run `alembic upgrade head` (from backend/) first.
+This script no longer creates the schema.
 """
 import sys
 
-from app.database import SessionLocal, Base, engine
+from app.database import SessionLocal
 from app import models, security
-
-Base.metadata.create_all(bind=engine)
 
 
 def main():

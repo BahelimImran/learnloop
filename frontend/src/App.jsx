@@ -12,6 +12,9 @@ import Dashboard from "./pages/Dashboard";
 import ClassDetail from "./pages/ClassDetail";
 import AttemptTest from "./pages/AttemptTest";
 import AdminPanel from "./pages/AdminPanel";
+import QuestionBank from "./pages/QuestionBank";
+import CreateTest from "./pages/CreateTest";
+import TestDetail from "./pages/TestDetail";
 
 function Shell({ children }) {
   return (
@@ -47,6 +50,36 @@ export default function App() {
             element={
               <ProtectedRoute allowedRoles={["teacher"]}>
                 <Shell><ClassDetail /></Shell>
+              </ProtectedRoute>
+            }
+          />
+
+          {/* Use case 23: Generate questions - Create test step 1. Use case 15: steps 2-3 */}
+          <Route
+            path="/teacher/class/:classId/new-test"
+            element={
+              <ProtectedRoute allowedRoles={["teacher"]}>
+                <Shell><CreateTest /></Shell>
+              </ProtectedRoute>
+            }
+          />
+
+          {/* Use case 15: CREATE TEST - read-only test page (S-006 adds students and scores) */}
+          <Route
+            path="/teacher/test/:testId"
+            element={
+              <ProtectedRoute allowedRoles={["teacher"]}>
+                <Shell><TestDetail /></Shell>
+              </ProtectedRoute>
+            }
+          />
+
+          {/* Use case 21: Browse question bank */}
+          <Route
+            path="/teacher/bank"
+            element={
+              <ProtectedRoute allowedRoles={["teacher"]}>
+                <Shell><QuestionBank /></Shell>
               </ProtectedRoute>
             }
           />

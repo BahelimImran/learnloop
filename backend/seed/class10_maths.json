@@ -1,0 +1,22 @@
+{
+  "grade": 10,
+  "subject": {"slug": "maths", "name": "Mathematics", "sort_order": 1},
+  "source": "NCERT Mathematics, Class 10 (rationalised syllabus, 2023-24 onward)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "Real Numbers", "topics": []},
+    {"number": 2, "name": "Polynomials", "topics": []},
+    {"number": 3, "name": "Pair of Linear Equations in Two Variables", "topics": []},
+    {"number": 4, "name": "Quadratic Equations", "topics": []},
+    {"number": 5, "name": "Arithmetic Progressions", "topics": []},
+    {"number": 6, "name": "Triangles", "topics": []},
+    {"number": 7, "name": "Coordinate Geometry", "topics": []},
+    {"number": 8, "name": "Introduction to Trigonometry", "topics": []},
+    {"number": 9, "name": "Some Applications of Trigonometry", "topics": []},
+    {"number": 10, "name": "Circles", "topics": []},
+    {"number": 11, "name": "Areas Related to Circles", "topics": []},
+    {"number": 12, "name": "Surface Areas and Volumes", "topics": []},
+    {"number": 13, "name": "Statistics", "topics": []},
+    {"number": 14, "name": "Probability", "topics": []}
+  ]
+}

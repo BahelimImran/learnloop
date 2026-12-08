@@ -1,0 +1,21 @@
+{
+  "grade": 10,
+  "subject": {"slug": "science", "name": "Science", "sort_order": 2},
+  "source": "NCERT Science, Class 10 (rationalised syllabus, 2023-24 onward)",
+  "note": "Chapter names to verify against current NCERT books",
+  "chapters": [
+    {"number": 1, "name": "Chemical Reactions and Equations", "topics": []},
+    {"number": 2, "name": "Acids, Bases and Salts", "topics": []},
+    {"number": 3, "name": "Metals and Non-metals", "topics": []},
+    {"number": 4, "name": "Carbon and its Compounds", "topics": []},
+    {"number": 5, "name": "Life Processes", "topics": []},
+    {"number": 6, "name": "Control and Coordination", "topics": []},
+    {"number": 7, "name": "How do Organisms Reproduce?", "topics": []},
+    {"number": 8, "name": "Heredity", "topics": []},
+    {"number": 9, "name": "Light - Reflection and Refraction", "topics": []},
+    {"number": 10, "name": "The Human Eye and the Colourful World", "topics": []},
+    {"number": 11, "name": "Electricity", "topics": []},
+    {"number": 12, "name": "Magnetic Effects of Electric Current", "topics": []},
+    {"number": 13, "name": "Our Environment", "topics": []}
+  ]
+}

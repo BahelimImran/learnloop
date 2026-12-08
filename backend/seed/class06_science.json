@@ -1,0 +1,2151 @@
+{
+  "grade": 6,
+  "subject": {
+    "slug": "science",
+    "name": "Science",
+    "sort_order": 2
+  },
+  "source": "NCERT Curiosity Class 6 (2024-25)",
+  "note": "Original questions written for LearnLoop; chapter/topic names to verify against the NCERT book",
+  "chapters": [
+    {
+      "number": 1,
+      "name": "The Wonderful World of Science",
+      "topics": [
+        "Science Around Us",
+        "Curiosity and Questions",
+        "The Scientific Method",
+        "Observation and Experiments"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Science Around Us"
+          ],
+          "text": "Where can we find science in our lives?",
+          "options": [
+            "Everywhere, such as in kitchens, fields and the sky",
+            "Only inside science laboratories with special equipment",
+            "Only in textbooks and the notes that teachers give",
+            "Only in big factories that make machines and medicines"
+          ],
+          "correct": "A",
+          "explanation": "Science is a way of understanding the world, so it is present in everyday things like cooking, farming and watching the sky."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Curiosity and Questions",
+            "The Scientific Method"
+          ],
+          "text": "You notice something surprising and want to understand it the scientific way. What is a good first step?",
+          "options": [
+            "Accept the first explanation that you hear",
+            "Ignore it because it is not in the textbook",
+            "Decide the answer without checking anything",
+            "Observe it carefully and ask a question about it"
+          ],
+          "correct": "D",
+          "explanation": "Science begins with careful observation and curiosity. Asking a clear question tells us what to investigate."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Observation and Experiments"
+          ],
+          "text": "Riya writes down in a notebook what she sees each day about a growing plant. What is she doing?",
+          "options": [
+            "Making a conclusion without data",
+            "Recording observations",
+            "Guessing the answer",
+            "Copying from a book"
+          ],
+          "correct": "B",
+          "explanation": "Writing down what we notice is called recording observations. Good records help us find patterns later."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Curiosity and Questions"
+          ],
+          "text": "Which of these is a scientific question that can be answered by doing a test?",
+          "options": [
+            "Which colour of flower is the most beautiful in a garden?",
+            "Which festival is the most fun to celebrate with friends?",
+            "Does a seed sprout faster in a warm place or a cold place?",
+            "Which song is the very best one to sing in the school assembly?"
+          ],
+          "correct": "C",
+          "explanation": "A scientific question can be checked by an experiment and measurement. Questions about likes and dislikes depend on opinion."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "The Scientific Method"
+          ],
+          "text": "In the scientific method, a possible explanation that can be tested by an experiment is called a:",
+          "options": [
+            "Hypothesis",
+            "Conclusion",
+            "Observation",
+            "Result"
+          ],
+          "correct": "A",
+          "explanation": "A hypothesis is a testable guess about why something happens. Experiments then check whether it is supported."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Observation and Experiments"
+          ],
+          "text": "Arjun keeps one pot of plants in sunlight and an identical pot in a dark cupboard, giving both the same water and soil. Why does he keep everything else the same?",
+          "options": [
+            "To make the experiment finish in fewer days than usual",
+            "So that any difference can be linked to sunlight alone",
+            "Because plants do not need water or soil to grow well",
+            "So that both plants dry up and die at the same time"
+          ],
+          "correct": "B",
+          "explanation": "In a fair test only one thing is changed at a time. Then any difference in the results can be explained by that one change."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "The Scientific Method"
+          ],
+          "text": "What should a scientist do if the results of an experiment do not support the hypothesis?",
+          "options": [
+            "Change the results so that they match the hypothesis",
+            "Stop asking questions about the topic and give up on it",
+            "Rethink the idea, form a new hypothesis and test again",
+            "Hide the results so that nobody else can see them"
+          ],
+          "correct": "C",
+          "explanation": "Results that do not match are useful. Scientists honestly report them and improve their idea before testing again."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "The Scientific Method"
+          ],
+          "text": "Which is the correct order of steps in a simple scientific method?",
+          "options": [
+            "Conclude, observe, test, ask a question, make a hypothesis",
+            "Test, conclude, observe, make a hypothesis, ask a question",
+            "Make a hypothesis, conclude, ask a question, observe, test",
+            "Observe, ask a question, make a hypothesis, test, conclude"
+          ],
+          "correct": "D",
+          "explanation": "We first notice something and ask about it, then suggest an explanation, test it, and finally draw a conclusion from the results."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Observation and Experiments"
+          ],
+          "text": "Why is it a good idea to repeat an experiment a few times?",
+          "options": [
+            "To use up the extra material left over in the laboratory",
+            "To make sure the result comes out different each time",
+            "To check that the results are reliable and not due to chance",
+            "Because the first result of an experiment is always wrong"
+          ],
+          "correct": "C",
+          "explanation": "If an experiment gives the same result again and again, we can trust it more. One result alone could be an accident."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "The Scientific Method"
+          ],
+          "text": "Meena notices that wet clothes dry faster on windy days. Which of these is a hypothesis based on her observation?",
+          "options": [
+            "Clothes were hung on the line outside today",
+            "Moving air makes water evaporate faster from clothes",
+            "The clothes were still wet early in the morning",
+            "It was a windy day and the sky was clear"
+          ],
+          "correct": "B",
+          "explanation": "A hypothesis tries to explain an observation and can be tested. The other options only describe what happened."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Observation and Experiments"
+          ],
+          "text": "To test whether salt dissolves faster in hot water, one student uses 100 mL of hot water with 1 spoon of salt, and another uses 50 mL of cold water with 3 spoons of salt. Why is this not a fair test?",
+          "options": [
+            "Salt never dissolves in water, whether hot or cold",
+            "Hot water cannot dissolve salt, only cold water can",
+            "Only one of the two students did the experiment",
+            "More than one thing was changed at the same time"
+          ],
+          "correct": "D",
+          "explanation": "The temperature, the amount of water and the amount of salt were all different. To compare fairly, only the temperature should change."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Diversity in the Living World",
+      "topics": [
+        "Biodiversity",
+        "Types of Plants",
+        "Leaf Venation and Roots",
+        "Adaptations and Habitats"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Types of Plants"
+          ],
+          "text": "Which type of plant has a thick, hard, woody main stem called a trunk, with branches high above the ground?",
+          "options": [
+            "Tree",
+            "Herb",
+            "Shrub",
+            "Creeper"
+          ],
+          "correct": "A",
+          "explanation": "Trees are tall plants with a strong woody trunk, and their branches start well above the ground. Shrubs branch near the base."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Types of Plants"
+          ],
+          "text": "Plants with weak stems that spread along the ground, like sweet potato and watermelon, are called:",
+          "options": [
+            "Climbers",
+            "Trees",
+            "Creepers",
+            "Shrubs"
+          ],
+          "correct": "C",
+          "explanation": "Creepers cannot stand upright and spread along the ground. Climbers also have weak stems but use support to grow upwards."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Leaf Venation and Roots"
+          ],
+          "text": "In which type of leaf venation do the veins run side by side along the length of the leaf?",
+          "options": [
+            "Parallel venation",
+            "Reticulate venation",
+            "Circular venation",
+            "Zigzag venation"
+          ],
+          "correct": "A",
+          "explanation": "When veins run side by side, the venation is parallel, as in grass and wheat. A net-like pattern of veins is called reticulate venation."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Adaptations and Habitats"
+          ],
+          "text": "A camel has long legs and can go without water for many days. These features help it live in which habitat?",
+          "options": [
+            "Ocean",
+            "Snowy mountains",
+            "Pond",
+            "Desert"
+          ],
+          "correct": "D",
+          "explanation": "Long legs keep the camel's body away from the hot sand, and it can survive long periods without water. These are adaptations to desert life."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Leaf Venation and Roots"
+          ],
+          "text": "A plant has one main thick root with smaller side roots growing from it. What is this root system called?",
+          "options": [
+            "Fibrous root",
+            "Taproot",
+            "Parallel root",
+            "Net root"
+          ],
+          "correct": "B",
+          "explanation": "A taproot has one main root with side roots, as in mustard and mango. Fibrous roots are many thin roots of similar size."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Leaf Venation and Roots"
+          ],
+          "text": "A plant has leaves with parallel venation. Which type of root is it most likely to have?",
+          "options": [
+            "Taproot",
+            "Fibrous roots",
+            "No roots at all",
+            "Roots that grow only in the air"
+          ],
+          "correct": "B",
+          "explanation": "Plants with parallel venation, such as wheat, maize and grass, usually have fibrous roots. Plants with reticulate venation usually have taproots."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Leaf Venation and Roots"
+          ],
+          "text": "Which of these plants has leaves with reticulate (net-like) venation?",
+          "options": [
+            "Wheat",
+            "Maize",
+            "Hibiscus",
+            "Sugarcane"
+          ],
+          "correct": "C",
+          "explanation": "Hibiscus leaves have a net-like pattern of veins. Wheat, maize and sugarcane have parallel venation."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Adaptations and Habitats"
+          ],
+          "text": "Why do many trees in snowy mountain regions, such as pine and deodar, have a cone-like shape with sloping branches?",
+          "options": [
+            "It helps them catch more rainwater for their roots",
+            "It keeps goats and other animals away from the trees",
+            "It helps them grow in hot, dry deserts as well",
+            "Snow slides off easily without breaking the branches"
+          ],
+          "correct": "D",
+          "explanation": "The sloping branches let heavy snow slide down. This adaptation protects the tree in cold, snowy places."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Biodiversity"
+          ],
+          "text": "The variety of different plants and animals found in a region is called:",
+          "options": [
+            "Biodiversity",
+            "Habitat",
+            "Adaptation",
+            "Classification"
+          ],
+          "correct": "A",
+          "explanation": "Biodiversity means the variety of living things in an area. A habitat is the place where a living being lives."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Leaf Venation and Roots",
+            "Biodiversity"
+          ],
+          "text": "Ravi puts wheat, maize and grass in one group, and mustard, hibiscus and mango in another. Which feature could he have used to make these groups?",
+          "options": [
+            "Whether they need sunlight",
+            "The type of leaf venation",
+            "Whether they grow in soil",
+            "Whether they need water"
+          ],
+          "correct": "B",
+          "explanation": "The first group has parallel venation and the second has reticulate venation. All six plants need sunlight, soil and water, so those cannot separate them."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Adaptations and Habitats"
+          ],
+          "text": "A student says, 'Desert plants have broad, thin leaves to collect more sunlight.' Why is this statement wrong?",
+          "options": [
+            "Desert plants have no stems, so they cannot hold any leaves",
+            "Desert plants grow only underwater, away from sunlight",
+            "Desert plants do not need sunlight to make their food",
+            "Desert plants usually have small leaves or spines to save water"
+          ],
+          "correct": "D",
+          "explanation": "Broad leaves lose a lot of water. Desert plants like cactus have spines or small leaves, which helps them save water."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Mindful Eating: A Path to a Healthy Body",
+      "topics": [
+        "Food Across India",
+        "Components of Food",
+        "Testing for Nutrients",
+        "Balanced Diet",
+        "Deficiency Diseases"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Components of Food"
+          ],
+          "text": "Which nutrient mainly gives our body energy and is found in large amounts in rice, wheat and potatoes?",
+          "options": [
+            "Proteins",
+            "Vitamins",
+            "Carbohydrates",
+            "Minerals"
+          ],
+          "correct": "C",
+          "explanation": "Rice, wheat and potatoes are rich in carbohydrates such as starch. Carbohydrates are the body's main source of energy."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Components of Food"
+          ],
+          "text": "Which group of foods is a rich source of proteins?",
+          "options": [
+            "Pulses, eggs and paneer",
+            "Sugar, honey and jaggery",
+            "Butter, ghee and oil",
+            "Cucumber, lettuce and bottle gourd"
+          ],
+          "correct": "A",
+          "explanation": "Pulses (dal), eggs and paneer are rich in proteins, which help the body grow and repair itself. Sugar is mainly carbohydrate and ghee is mainly fat."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Balanced Diet"
+          ],
+          "text": "A diet that contains all the nutrients in the right amounts, along with water and roughage, is called:",
+          "options": [
+            "A fast-food diet",
+            "A balanced diet",
+            "A high-sugar diet",
+            "A protein-only diet"
+          ],
+          "correct": "B",
+          "explanation": "A balanced diet gives the body every nutrient it needs in the right amounts. Eating only one kind of food cannot do this."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Food Across India"
+          ],
+          "text": "The traditional foods eaten in a region of India depend mostly on:",
+          "options": [
+            "The crops that grow there and the local climate",
+            "The colour of the houses and buildings in that region",
+            "The number of schools and colleges in that area",
+            "The rivers and mountains of faraway countries"
+          ],
+          "correct": "A",
+          "explanation": "People traditionally eat what grows well locally. For example, rice is common where there is plenty of rain and water."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Deficiency Diseases"
+          ],
+          "text": "Which disease is caused by a lack of vitamin C?",
+          "options": [
+            "Rickets",
+            "Night blindness",
+            "Goitre",
+            "Scurvy"
+          ],
+          "correct": "D",
+          "explanation": "Lack of vitamin C causes scurvy, with bleeding gums. Citrus fruits and amla are good sources of vitamin C."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Testing for Nutrients"
+          ],
+          "text": "When a few drops of dilute iodine solution are added to a food that contains starch, the food turns:",
+          "options": [
+            "Violet",
+            "Bright red",
+            "Blue-black",
+            "Yellow-green"
+          ],
+          "correct": "C",
+          "explanation": "Iodine turns blue-black in the presence of starch. This is a simple test for starch in foods like potato and rice."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Testing for Nutrients"
+          ],
+          "text": "To test a food for fat, a student rubs it on a piece of paper and lets it dry. What shows that fat is present?",
+          "options": [
+            "The paper turns blue-black in colour",
+            "An oily patch through which light can pass",
+            "The paper turns violet after some time",
+            "The paper stays completely dry and plain"
+          ],
+          "correct": "B",
+          "explanation": "Fat leaves an oily, see-through patch on paper that does not dry away. Water would evaporate and leave no such patch."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Components of Food"
+          ],
+          "text": "Dietary fibre (roughage) is important mainly because it:",
+          "options": [
+            "Helps food move through the digestive system and prevents constipation",
+            "Gives the body most of the energy it needs for running and playing",
+            "Builds muscles quickly and helps the body grow taller very fast",
+            "Cures scurvy and protects our gums from bleeding and swelling"
+          ],
+          "correct": "A",
+          "explanation": "Roughage does not give nutrients but helps the body pass out undigested food. Whole grains, fruits and vegetables are good sources."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Deficiency Diseases"
+          ],
+          "text": "Swelling of the neck called goitre can be prevented by using salt that contains:",
+          "options": [
+            "Iron",
+            "Calcium",
+            "Vitamin C",
+            "Iodine"
+          ],
+          "correct": "D",
+          "explanation": "Goitre is caused by a lack of iodine. Using iodised salt in cooking helps prevent it."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Testing for Nutrients"
+          ],
+          "text": "A food sample turns violet when a few drops of copper sulphate solution and sodium hydroxide solution are added to it. Which nutrient is present?",
+          "options": [
+            "Starch",
+            "Fat",
+            "Protein",
+            "Vitamin C"
+          ],
+          "correct": "C",
+          "explanation": "A violet colour with copper sulphate and sodium hydroxide shows that protein is present. Starch is tested with iodine instead."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Balanced Diet"
+          ],
+          "text": "Kabir eats only fried snacks and sweets for many weeks. Which problem is he most likely to face over time?",
+          "options": [
+            "Getting extra protein that builds strong muscles quickly",
+            "Getting rickets because of too much sunlight on the skin",
+            "Gaining extra body weight and lacking vitamins and minerals",
+            "Getting much more dietary fibre than his body needs"
+          ],
+          "correct": "C",
+          "explanation": "Fried snacks and sweets are high in fat and sugar but low in vitamins, minerals and fibre. A diet like this is not balanced and can lead to obesity."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Exploring Magnets",
+      "topics": [
+        "Magnetic and Non-magnetic Materials",
+        "Poles of a Magnet",
+        "Finding Directions",
+        "Attraction and Repulsion",
+        "Care of Magnets"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Magnetic and Non-magnetic Materials"
+          ],
+          "text": "Which of these objects will be attracted by a magnet?",
+          "options": [
+            "A plastic ruler",
+            "A wooden pencil",
+            "A rubber eraser",
+            "An iron nail"
+          ],
+          "correct": "D",
+          "explanation": "Iron is a magnetic material, so a magnet attracts it. Plastic, wood and rubber are non-magnetic."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Poles of a Magnet"
+          ],
+          "text": "The two ends of a bar magnet, where its attraction is strongest, are called its:",
+          "options": [
+            "Poles",
+            "Centre",
+            "Sides",
+            "Labels"
+          ],
+          "correct": "A",
+          "explanation": "Every magnet has a north pole and a south pole. Iron filings stick most at the poles because the attraction is strongest there."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Finding Directions"
+          ],
+          "text": "A bar magnet hanging freely from a thread comes to rest pointing in which direction?",
+          "options": [
+            "East-west",
+            "North-south",
+            "Up-down",
+            "A different direction each time"
+          ],
+          "correct": "B",
+          "explanation": "A freely suspended magnet always settles in the north-south direction. This property is used to find directions."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Finding Directions"
+          ],
+          "text": "A device with a small magnetic needle that is used to find directions is called a:",
+          "options": [
+            "Thermometer",
+            "Measuring tape",
+            "Compass",
+            "Stopwatch"
+          ],
+          "correct": "C",
+          "explanation": "A compass has a magnetised needle that points north-south. Travellers and sailors use it to find their way."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Attraction and Repulsion"
+          ],
+          "text": "What happens when the north pole of one magnet is brought near the north pole of another magnet?",
+          "options": [
+            "They pull towards each other",
+            "Nothing happens",
+            "Both magnets lose their magnetism",
+            "They push each other away"
+          ],
+          "correct": "D",
+          "explanation": "Like poles repel each other and unlike poles attract. Two north poles are like poles, so they repel."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Magnetic and Non-magnetic Materials"
+          ],
+          "text": "Which of these metals is NOT attracted by a magnet?",
+          "options": [
+            "Iron",
+            "Copper",
+            "Nickel",
+            "Cobalt"
+          ],
+          "correct": "B",
+          "explanation": "Iron, nickel and cobalt are magnetic materials. Copper is a metal but it is not attracted by a magnet."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Magnetic and Non-magnetic Materials"
+          ],
+          "text": "A natural rock that attracts iron was discovered long ago and was used to make early magnets. What is it called?",
+          "options": [
+            "Magnetite",
+            "Marble",
+            "Granite",
+            "Limestone"
+          ],
+          "correct": "A",
+          "explanation": "Magnetite is a natural magnet found in rocks. Marble, granite and limestone do not attract iron."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Poles of a Magnet"
+          ],
+          "text": "A bar magnet is broken into two pieces. What will each piece have?",
+          "options": [
+            "Only a north pole and no south pole",
+            "Only a south pole and no north pole",
+            "No poles at all, so it is not a magnet",
+            "Both a north pole and a south pole"
+          ],
+          "correct": "D",
+          "explanation": "Each piece becomes a complete magnet with its own north and south poles. A magnet with only one pole does not exist."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Care of Magnets"
+          ],
+          "text": "Which of these can make a magnet lose its magnetism?",
+          "options": [
+            "Keeping it carefully inside a closed wooden box",
+            "Wiping its surface gently with a soft dry cloth",
+            "Heating it, hammering it or dropping it again and again",
+            "Storing it in pairs with unlike poles placed side by side"
+          ],
+          "correct": "C",
+          "explanation": "Heat, strong blows and repeated falls weaken a magnet. Storing magnets properly in pairs helps them keep their magnetism."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Attraction and Repulsion"
+          ],
+          "text": "An unknown metal bar is brought near a bar magnet. Which observation proves that the unknown bar is itself a magnet?",
+          "options": [
+            "One of its ends pushes away a pole of the bar magnet",
+            "One of its ends is pulled towards a pole of the bar magnet",
+            "It is made of a shiny, smooth and silvery metal",
+            "It is heavier and longer than the bar magnet"
+          ],
+          "correct": "A",
+          "explanation": "A magnet attracts plain iron too, so attraction does not prove anything. Only two magnets can repel each other, so repulsion is the sure test."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Finding Directions"
+          ],
+          "text": "A compass is placed very close to a bar magnet. What happens to its needle?",
+          "options": [
+            "It stops working for ever and never points in any direction again",
+            "It turns according to the bar magnet instead of pointing north",
+            "It swings round and always points to the east",
+            "It does not change at all and keeps pointing north"
+          ],
+          "correct": "B",
+          "explanation": "The nearby magnet pulls on the needle more strongly than the Earth does. That is why a compass should be kept away from magnets when finding directions."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Measurement of Length and Motion",
+      "topics": [
+        "Standard Units",
+        "Measuring Length Correctly",
+        "Measuring Curved Lines",
+        "Motion and Rest",
+        "Types of Motion"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Standard Units"
+          ],
+          "text": "What is the SI unit of length?",
+          "options": [
+            "Centimetre",
+            "Kilometre",
+            "Metre",
+            "Inch"
+          ],
+          "correct": "C",
+          "explanation": "The SI unit of length is the metre (m). Centimetre and kilometre are smaller and larger units made from the metre."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Standard Units"
+          ],
+          "text": "How many centimetres make one metre?",
+          "options": [
+            "100",
+            "10",
+            "1000",
+            "60"
+          ],
+          "correct": "A",
+          "explanation": "1 metre = 100 centimetres. Similarly, 1 centimetre = 10 millimetres and 1 kilometre = 1000 metres."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Types of Motion"
+          ],
+          "text": "A child on a swing moves to and fro about the same place. What type of motion is this?",
+          "options": [
+            "Straight-line motion",
+            "Circular motion",
+            "No motion at all",
+            "Oscillatory motion"
+          ],
+          "correct": "D",
+          "explanation": "Moving back and forth about a fixed point is oscillatory motion. A pendulum also shows this motion."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Standard Units"
+          ],
+          "text": "Why do we need standard units of length instead of hand spans or foot lengths?",
+          "options": [
+            "Because hand spans are too easy and quick for anyone to use",
+            "Because the size of body parts differs from person to person",
+            "Because standard units keep changing every single year",
+            "Because body parts cannot be used to measure anything"
+          ],
+          "correct": "B",
+          "explanation": "A hand span of an adult is longer than that of a child, so results would not match. Standard units give the same result for everyone."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Measuring Length Correctly"
+          ],
+          "text": "While reading a scale, where should your eye be?",
+          "options": [
+            "A little to the left of the point being read",
+            "Directly above the point being read",
+            "A little to the right of the point being read",
+            "Anywhere at all, as it does not matter"
+          ],
+          "correct": "B",
+          "explanation": "Looking from the side makes the mark seem shifted and gives a wrong reading. The eye should be exactly above the mark."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Measuring Length Correctly"
+          ],
+          "text": "The zero mark of Ravi's ruler is broken. How can he still measure a pencil correctly?",
+          "options": [
+            "Start from the broken edge and read the length directly from the scale as usual",
+            "Guess the length by looking at the pencil and the ruler side by side",
+            "He cannot measure with this ruler at all, so he needs a new ruler",
+            "Start from a full mark, such as 1 cm, and subtract it from the final reading"
+          ],
+          "correct": "D",
+          "explanation": "Any full mark can be used as the starting point. The length is the difference between the end reading and the starting reading."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Measuring Curved Lines"
+          ],
+          "text": "What is the best way to measure the length of a curved line drawn on paper?",
+          "options": [
+            "Place a straight ruler between the two ends of the curve and read it",
+            "Count the bends in the curve and add one centimetre for each bend",
+            "Lay a thread along the curve, mark it, straighten it and measure it",
+            "Measure only the straight parts of the curve and ignore the bends"
+          ],
+          "correct": "C",
+          "explanation": "A thread can follow every bend of the curve. When straightened, its marked length equals the length of the curve."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Measuring Length Correctly"
+          ],
+          "text": "One end of a pencil is at the 2.0 cm mark of a scale and the other end is at the 14.5 cm mark. What is the length of the pencil?",
+          "options": [
+            "12.5 cm",
+            "14.5 cm",
+            "16.5 cm",
+            "12.0 cm"
+          ],
+          "correct": "A",
+          "explanation": "Length = end reading - start reading = 14.5 cm - 2.0 cm = 12.5 cm."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Motion and Rest"
+          ],
+          "text": "We say that an object is in motion when:",
+          "options": [
+            "It is very heavy and large",
+            "It makes a loud sound",
+            "Its colour changes with time",
+            "Its position changes with time"
+          ],
+          "correct": "D",
+          "explanation": "Motion means a change in position over time. An object whose position does not change is at rest."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Types of Motion"
+          ],
+          "text": "Which of these shows circular motion and linear motion at the same time?",
+          "options": [
+            "The pendulum of a clock swinging to and fro",
+            "A stone lying still on the ground near a road",
+            "A wheel of a bicycle moving along a straight road",
+            "A child on a swing going back and forth in the park"
+          ],
+          "correct": "C",
+          "explanation": "The wheel spins around its centre (circular motion) while the whole bicycle moves forward in a straight line (linear motion)."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Motion and Rest"
+          ],
+          "text": "To a passenger in a moving train, the trees outside seem to move backwards, though they are fixed in the ground. What does this show?",
+          "options": [
+            "Trees can move on their own when nobody is looking at them",
+            "Whether a thing seems to move depends on what we compare it with",
+            "The train is not moving at all and only the trees are moving",
+            "The passenger's eyes are not working properly and need a check-up"
+          ],
+          "correct": "B",
+          "explanation": "The trees are at rest compared with the ground but change position compared with the passenger. Motion is always described with respect to something else."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Materials Around Us",
+      "topics": [
+        "Objects and Materials",
+        "Lustre and Hardness",
+        "Solubility in Water",
+        "Floating and Sinking",
+        "Transparency"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Objects and Materials"
+          ],
+          "text": "Which of these is a material, not an object?",
+          "options": [
+            "Wood",
+            "Chair",
+            "Spoon",
+            "Bottle"
+          ],
+          "correct": "A",
+          "explanation": "A material is what an object is made of. Wood is a material, while chairs, spoons and bottles are objects."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Transparency"
+          ],
+          "text": "Materials through which we can see clearly, such as clean glass, are called:",
+          "options": [
+            "Translucent",
+            "Opaque",
+            "Lustrous",
+            "Transparent"
+          ],
+          "correct": "D",
+          "explanation": "Transparent materials let light pass through fully, so we can see clearly through them."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Solubility in Water"
+          ],
+          "text": "Which of these disappears completely when stirred in water?",
+          "options": [
+            "Sugar",
+            "Sand",
+            "Sawdust",
+            "Chalk powder"
+          ],
+          "correct": "A",
+          "explanation": "Sugar is soluble in water, so it dissolves and cannot be seen. Sand, sawdust and chalk powder do not dissolve."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Lustre and Hardness"
+          ],
+          "text": "The natural shine of materials such as gold and copper is called:",
+          "options": [
+            "Transparency",
+            "Lustre",
+            "Solubility",
+            "Roughness"
+          ],
+          "correct": "B",
+          "explanation": "Many metals have a shiny surface. This shine is called lustre."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Transparency"
+          ],
+          "text": "Butter paper lets some light pass through, but we cannot see clearly through it. Such materials are called:",
+          "options": [
+            "Transparent",
+            "Opaque",
+            "Translucent",
+            "Soluble"
+          ],
+          "correct": "C",
+          "explanation": "Translucent materials let only part of the light through, so objects behind them look blurred."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Floating and Sinking"
+          ],
+          "text": "Which of these will float on water?",
+          "options": [
+            "An iron nail",
+            "A wooden block",
+            "A stone",
+            "A small glass marble"
+          ],
+          "correct": "B",
+          "explanation": "Wood floats on water, while an iron nail, a stone and a glass marble sink."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Solubility in Water"
+          ],
+          "text": "Which of these liquids mixes completely with water?",
+          "options": [
+            "Coconut oil",
+            "Mustard oil",
+            "Vinegar",
+            "Kerosene"
+          ],
+          "correct": "C",
+          "explanation": "Vinegar mixes fully with water. Oils and kerosene do not mix and form a separate layer on top."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Transparency"
+          ],
+          "text": "Why is clear glass used to make windows?",
+          "options": [
+            "It is opaque and blocks all the light from outside",
+            "It is soluble and dissolves in rainwater",
+            "It is soft and bends easily into any shape",
+            "It is transparent and lets light into the room"
+          ],
+          "correct": "D",
+          "explanation": "Clear glass lets light pass through, so the room is bright and we can see outside."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Lustre and Hardness"
+          ],
+          "text": "Which of these is made of a soft material that can be pressed easily?",
+          "options": [
+            "A sponge",
+            "An iron rod",
+            "A stone",
+            "A steel spoon"
+          ],
+          "correct": "A",
+          "explanation": "A sponge can be squeezed easily, so it is soft. Iron, stone and steel are hard and cannot be pressed by hand."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Solubility in Water"
+          ],
+          "text": "Asha keeps adding salt to a glass of water and stirring well each time. What will she finally observe?",
+          "options": [
+            "The salt keeps dissolving, however much she adds",
+            "All the water slowly turns into solid salt",
+            "Some salt stops dissolving and settles at the bottom",
+            "The salt forms a floating layer on top of the water"
+          ],
+          "correct": "C",
+          "explanation": "A fixed amount of water can dissolve only a limited amount of salt. After that, extra salt stays undissolved at the bottom."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Transparency"
+          ],
+          "text": "Which list is arranged in order from transparent to translucent to opaque?",
+          "options": [
+            "Wooden board, butter paper, clear glass",
+            "Clear glass, butter paper, wooden board",
+            "Butter paper, clear glass, wooden board",
+            "Clear glass, wooden board, butter paper"
+          ],
+          "correct": "B",
+          "explanation": "Clear glass is transparent, butter paper is translucent and a wooden board is opaque."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Temperature and its Measurement",
+      "topics": [
+        "Hot and Cold",
+        "Clinical Thermometer",
+        "Laboratory Thermometer",
+        "Using Thermometers Safely"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Hot and Cold"
+          ],
+          "text": "The degree of hotness or coldness of an object is called its:",
+          "options": [
+            "Temperature",
+            "Weight",
+            "Length",
+            "Volume"
+          ],
+          "correct": "A",
+          "explanation": "Temperature tells us how hot or cold something is. It is measured with a thermometer."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Clinical Thermometer"
+          ],
+          "text": "What is the average normal temperature of the human body?",
+          "options": [
+            "About 27 °C",
+            "About 47 °C",
+            "About 100 °C",
+            "About 37 °C"
+          ],
+          "correct": "D",
+          "explanation": "The average normal body temperature is about 37 °C. It can vary slightly from person to person."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Clinical Thermometer"
+          ],
+          "text": "Which thermometer is specially made to measure human body temperature?",
+          "options": [
+            "Laboratory thermometer",
+            "Compass",
+            "Clinical thermometer",
+            "Measuring tape"
+          ],
+          "correct": "C",
+          "explanation": "A clinical thermometer is designed for the human body, with a range of about 35 °C to 42 °C."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Hot and Cold"
+          ],
+          "text": "Temperature is commonly measured in:",
+          "options": [
+            "Metres (m)",
+            "Kilograms (kg)",
+            "Seconds (s)",
+            "Degrees Celsius (°C)"
+          ],
+          "correct": "D",
+          "explanation": "Temperature is commonly measured on the Celsius scale in degrees Celsius. Metres measure length, kilograms mass and seconds time."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Clinical Thermometer"
+          ],
+          "text": "What is the usual range of a clinical thermometer?",
+          "options": [
+            "-10 °C to 110 °C",
+            "35 °C to 42 °C",
+            "0 °C to 50 °C",
+            "100 °C to 200 °C"
+          ],
+          "correct": "B",
+          "explanation": "Human body temperature stays within a small range, so a clinical thermometer only needs to read from about 35 °C to 42 °C."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Laboratory Thermometer"
+          ],
+          "text": "What is the usual range of a laboratory thermometer?",
+          "options": [
+            "-10 °C to 110 °C",
+            "35 °C to 42 °C",
+            "0 °C to 10 °C",
+            "50 °C to 500 °C"
+          ],
+          "correct": "A",
+          "explanation": "A laboratory thermometer usually reads from -10 °C to 110 °C, so it can measure both ice-cold and boiling water."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Clinical Thermometer",
+            "Using Thermometers Safely"
+          ],
+          "text": "Why should a clinical thermometer not be used to measure the temperature of boiling water?",
+          "options": [
+            "It cannot measure the temperature of any liquid",
+            "Its scale goes up only to about 42 °C",
+            "It works only in cold places like hill stations",
+            "It is made only for measuring the air in a room"
+          ],
+          "correct": "B",
+          "explanation": "Boiling water is about 100 °C, far beyond the range of a clinical thermometer. The thermometer could break."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Hot and Cold"
+          ],
+          "text": "Why can we not rely on our sense of touch to find the temperature of an object?",
+          "options": [
+            "Touch always gives the exact temperature of every object",
+            "Our skin cannot feel any heat or cold at all",
+            "Touch can mislead us and cannot give an exact value",
+            "Temperature can be found only by looking at the object closely"
+          ],
+          "correct": "C",
+          "explanation": "How warm something feels depends on what we touched before. A thermometer gives a reliable, exact reading."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Using Thermometers Safely"
+          ],
+          "text": "Many homes and hospitals now use digital thermometers instead of mercury thermometers. Why?",
+          "options": [
+            "Mercury is poisonous and is harmful if the thermometer breaks",
+            "Mercury thermometers cannot measure body temperature at all",
+            "Mercury is a harmless liquid, so it is safe to throw away",
+            "Digital thermometers are also filled with mercury inside"
+          ],
+          "correct": "A",
+          "explanation": "Mercury is a toxic substance. Digital thermometers avoid this danger and are easy to read."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Hot and Cold"
+          ],
+          "text": "Pooja keeps her left hand in cold water and her right hand in warm water for a minute. Then she puts both hands into lukewarm water. What does she feel?",
+          "options": [
+            "Both hands feel equally warm",
+            "The left hand feels cold and the right hand feels warm",
+            "Both hands feel very cold",
+            "The left hand feels warm and the right hand feels cold"
+          ],
+          "correct": "D",
+          "explanation": "The hand that was in cold water finds the lukewarm water warmer, and the hand from warm water finds it cooler. This shows touch is not reliable for judging temperature."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Laboratory Thermometer",
+            "Using Thermometers Safely"
+          ],
+          "text": "When measuring the temperature of hot water with a laboratory thermometer, why should you read it while the bulb is still in the water?",
+          "options": [
+            "The liquid inside freezes as soon as it touches the air",
+            "It makes the water boil faster and gives a higher reading",
+            "The reading changes as soon as the bulb is taken out",
+            "The scale can be seen clearly only when it is under water"
+          ],
+          "correct": "C",
+          "explanation": "A laboratory thermometer has no kink to hold the reading. Once out of the water, the liquid level changes, so the reading must be taken with the bulb in the water."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "A Journey through States of Water",
+      "topics": [
+        "Three States of Water",
+        "Solids, Liquids and Gases",
+        "Evaporation",
+        "Factors Affecting Evaporation",
+        "Condensation"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Three States of Water"
+          ],
+          "text": "Ice, water and water vapour are three states of the same substance. Which one is the solid state?",
+          "options": [
+            "Liquid water",
+            "Ice",
+            "Water vapour",
+            "Steam"
+          ],
+          "correct": "B",
+          "explanation": "Ice is water in the solid state. Liquid water is the liquid state, and water vapour is the gaseous state."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Evaporation"
+          ],
+          "text": "The slow change of water into water vapour from its surface, without boiling, is called:",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Freezing",
+            "Melting"
+          ],
+          "correct": "A",
+          "explanation": "Evaporation happens at the surface of water at any temperature. That is how puddles dry up."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Condensation"
+          ],
+          "text": "Tiny water droplets form on the outside of a glass of ice-cold water. Why does this happen?",
+          "options": [
+            "Water leaks out through tiny holes in the glass",
+            "The ice inside evaporates through the glass",
+            "The glass melts slightly because it is so cold",
+            "Water vapour in the air condenses on the cold glass"
+          ],
+          "correct": "D",
+          "explanation": "Water vapour in the air cools when it touches the cold glass and turns into liquid droplets. This is condensation."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Solids, Liquids and Gases"
+          ],
+          "text": "Which state of matter has both a fixed shape and a fixed volume?",
+          "options": [
+            "Liquid",
+            "Gas",
+            "Solid",
+            "Water vapour"
+          ],
+          "correct": "C",
+          "explanation": "Solids keep their own shape and volume. Liquids take the shape of their container, and gases fill all the space available."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Solids, Liquids and Gases"
+          ],
+          "text": "A liquid takes the shape of its container. What can we say about the volume of a liquid?",
+          "options": [
+            "It has a fixed volume",
+            "It has no fixed volume",
+            "Its volume doubles in a bigger container",
+            "It has no volume at all"
+          ],
+          "correct": "A",
+          "explanation": "Pouring 1 L of water into a different container changes its shape but it is still 1 L. Liquids have a fixed volume but no fixed shape."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Factors Affecting Evaporation"
+          ],
+          "text": "On which kind of day will wet clothes dry the fastest?",
+          "options": [
+            "A cool, cloudy and still day",
+            "A hot, sunny and windy day",
+            "A humid, rainy day",
+            "A cold night with no wind"
+          ],
+          "correct": "B",
+          "explanation": "High temperature and moving air both speed up evaporation. Humid, cool and still air slow it down."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Evaporation"
+          ],
+          "text": "Why does water in an earthen pot (matka) stay cooler than the surrounding air on a hot day?",
+          "options": [
+            "Clay makes cold air on its own and blows it into the water",
+            "The clay of the pot slowly turns some of the water inside into ice",
+            "The water becomes heavier and cooler when kept in clay",
+            "Water seeping out through tiny pores evaporates and cools the pot"
+          ],
+          "correct": "D",
+          "explanation": "Evaporation causes cooling. As water evaporates from the outer surface of the matka, it takes heat away, cooling the water inside."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Factors Affecting Evaporation"
+          ],
+          "text": "Why does water in a wide plate evaporate faster than the same amount of water in a narrow glass?",
+          "options": [
+            "The plate exposes a larger surface area to the air",
+            "The plate is heavier and thicker than the glass",
+            "The glass has more air trapped inside it",
+            "Water in a plate gets hotter than boiling point"
+          ],
+          "correct": "A",
+          "explanation": "Evaporation takes place from the surface. A larger surface area lets more water evaporate at the same time."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Solids, Liquids and Gases"
+          ],
+          "text": "What happens to a gas, such as the smell of incense, released in one corner of a closed room?",
+          "options": [
+            "It stays in one corner as a lump",
+            "It spreads to fill the whole room",
+            "It takes the shape of a cube",
+            "It sinks to the floor as a liquid"
+          ],
+          "correct": "B",
+          "explanation": "Gases have no fixed shape or volume. They spread out to fill all the space available."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Factors Affecting Evaporation"
+          ],
+          "text": "Clothes take much longer to dry on a humid day in the rainy season. Why?",
+          "options": [
+            "Water cannot evaporate at all when the air temperature is below 100 °C",
+            "Humid air has no oxygen in it, so clothes cannot dry",
+            "The air already holds a lot of water vapour, so evaporation is slow",
+            "Wet clothes absorb more water vapour from the Sun's rays"
+          ],
+          "correct": "C",
+          "explanation": "When air is already full of moisture, it cannot take up much more water vapour. So water evaporates slowly from the clothes."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Evaporation"
+          ],
+          "text": "Water boils at 100 °C, yet wet clothes dry in the sun at about 30 °C. What does this show?",
+          "options": [
+            "The clothes get heated above 100 °C by the sunlight",
+            "Water boils at only 30 °C when it is in the sun",
+            "Clothes dry only because of condensation, not evaporation",
+            "Evaporation can take place below the boiling point"
+          ],
+          "correct": "D",
+          "explanation": "Boiling happens at one fixed temperature, but evaporation happens slowly at the surface at any temperature. That is how clothes and puddles dry without boiling."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Methods of Separation in Everyday Life",
+      "topics": [
+        "Handpicking and Sieving",
+        "Threshing and Winnowing",
+        "Sedimentation and Decantation",
+        "Filtration",
+        "Evaporation and Churning"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Handpicking and Sieving"
+          ],
+          "text": "Small stones are removed from rice by hand before cooking. This method of separation is called:",
+          "options": [
+            "Handpicking",
+            "Winnowing",
+            "Filtration",
+            "Churning"
+          ],
+          "correct": "A",
+          "explanation": "Handpicking is used when the unwanted particles are few, large and easy to see, like stones in rice or dal."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Handpicking and Sieving"
+          ],
+          "text": "Which method uses a utensil with tiny holes to separate bran from flour?",
+          "options": [
+            "Decantation",
+            "Sieving",
+            "Evaporation",
+            "Threshing"
+          ],
+          "correct": "B",
+          "explanation": "In sieving, the fine flour passes through the holes of the sieve while the bigger bran pieces stay behind."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Evaporation and Churning"
+          ],
+          "text": "Butter is separated from curd or buttermilk by:",
+          "options": [
+            "Sieving",
+            "Winnowing",
+            "Handpicking",
+            "Churning"
+          ],
+          "correct": "D",
+          "explanation": "When curd is churned, the lighter butter collects and floats on top. It can then be removed."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Threshing and Winnowing"
+          ],
+          "text": "Beating harvested stalks to separate the grains from them is called:",
+          "options": [
+            "Winnowing",
+            "Sieving",
+            "Threshing",
+            "Filtration"
+          ],
+          "correct": "C",
+          "explanation": "Farmers beat the dried stalks, or use animals or machines, so that the grains come off. This is threshing."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Threshing and Winnowing"
+          ],
+          "text": "Winnowing separates husk from grain using wind. Why does this work?",
+          "options": [
+            "The husk is lighter and is blown away, while the heavier grain falls close by",
+            "The grain is lighter and gets blown away, while the heavier husk falls close by",
+            "The husk dissolves in the moving air and disappears completely",
+            "The wind makes the grains stick together so that they cannot fly"
+          ],
+          "correct": "A",
+          "explanation": "Winnowing works because husk and grain differ in weight. The wind carries the light husk away and the heavy grain drops nearby."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Sedimentation and Decantation"
+          ],
+          "text": "Muddy water is left undisturbed in a bucket and the mud settles at the bottom. This process is called:",
+          "options": [
+            "Evaporation",
+            "Sedimentation",
+            "Winnowing",
+            "Churning"
+          ],
+          "correct": "B",
+          "explanation": "When heavier insoluble particles settle down in a liquid, it is called sedimentation."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Sedimentation and Decantation"
+          ],
+          "text": "After the mud settles, the clearer water on top is gently poured into another vessel without disturbing the mud. This is called:",
+          "options": [
+            "Sedimentation",
+            "Threshing",
+            "Decantation",
+            "Sieving"
+          ],
+          "correct": "C",
+          "explanation": "Pouring off the liquid and leaving the settled solid behind is decantation. It is usually done after sedimentation."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Filtration"
+          ],
+          "text": "Which method is used to separate tea leaves from prepared tea?",
+          "options": [
+            "Evaporation of the tea",
+            "Winnowing the tea leaves",
+            "Churning with a spoon",
+            "Filtration using a strainer"
+          ],
+          "correct": "D",
+          "explanation": "The strainer lets the liquid tea pass through and holds back the tea leaves. This is filtration."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Evaporation and Churning"
+          ],
+          "text": "How is common salt obtained from sea water in coastal areas such as Gujarat?",
+          "options": [
+            "Sea water is churned in big tanks for many hours until all the salt floats",
+            "Sea water is poured through a sieve that catches the salt",
+            "Sea water is kept in shallow pits and the Sun's heat evaporates the water",
+            "Workers handpick the salt grains from the waves near the shore"
+          ],
+          "correct": "C",
+          "explanation": "Salt is dissolved in sea water. When the water evaporates in the sun, the salt is left behind."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Filtration",
+            "Evaporation and Churning"
+          ],
+          "text": "A mixture contains sand, salt and water. Which order of steps will give you back dry salt?",
+          "options": [
+            "Filter to remove the sand, then evaporate the water",
+            "Evaporate all the water first, then filter to remove the sand",
+            "Winnow the mixture in the wind, then churn it",
+            "Handpick the salt crystals, then sieve the water"
+          ],
+          "correct": "A",
+          "explanation": "Sand does not dissolve, so filtering removes it first. Evaporating the clear salty water then leaves the salt behind."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Filtration"
+          ],
+          "text": "Why can salt dissolved in water not be removed by filtration?",
+          "options": [
+            "Salt is heavier than the filter paper, so it tears the paper",
+            "Dissolved salt passes through the filter paper with the water",
+            "Filtration works only for separating gases, not liquids",
+            "Salt particles are too big to pass through the paper"
+          ],
+          "correct": "B",
+          "explanation": "Filtration only removes insoluble solids. Dissolved salt is spread through the water and passes through the filter with it, so evaporation is needed."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Living Creatures: Exploring their Characteristics",
+      "topics": [
+        "Living and Non-living Things",
+        "Characteristics of Living Beings",
+        "Seed Germination",
+        "Life Cycles"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Living and Non-living Things"
+          ],
+          "text": "Which of these is a living thing?",
+          "options": [
+            "A stone",
+            "A plastic toy",
+            "A cloud",
+            "An earthworm"
+          ],
+          "correct": "D",
+          "explanation": "An earthworm eats, grows, breathes and reproduces. Stones, toys and clouds do none of these."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Characteristics of Living Beings"
+          ],
+          "text": "Which of these is a characteristic of living beings?",
+          "options": [
+            "They never need food",
+            "They never change during their life",
+            "They grow and reproduce",
+            "They do not respond to anything"
+          ],
+          "correct": "C",
+          "explanation": "All living beings grow, need food, respond to changes around them and produce young ones of their own kind."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Characteristics of Living Beings"
+          ],
+          "text": "The process in which living beings take in air and use it to get energy from food is called:",
+          "options": [
+            "Excretion",
+            "Respiration",
+            "Germination",
+            "Reproduction"
+          ],
+          "correct": "B",
+          "explanation": "Respiration releases energy from food. Animals and plants both respire."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Characteristics of Living Beings"
+          ],
+          "text": "The removal of waste materials from the body of a living being is called:",
+          "options": [
+            "Respiration",
+            "Germination",
+            "Digestion",
+            "Excretion"
+          ],
+          "correct": "D",
+          "explanation": "Excretion removes harmful wastes from the body. Plants and animals both excrete."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Characteristics of Living Beings"
+          ],
+          "text": "The leaves of the touch-me-not (chhui-mui) plant fold when touched. What does this show about plants?",
+          "options": [
+            "They respond to a stimulus",
+            "They move from one place to another",
+            "They make food at night",
+            "They breathe through the soil"
+          ],
+          "correct": "A",
+          "explanation": "A touch is a stimulus, and folding is the plant's response. Responding to stimuli is a feature of living beings."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Seed Germination"
+          ],
+          "text": "Which conditions are needed for most seeds to germinate?",
+          "options": [
+            "Water, air and a suitable temperature",
+            "Only sunlight, with no need for water",
+            "Only soil, kept completely dry and warm",
+            "Only fertiliser mixed into the soil"
+          ],
+          "correct": "A",
+          "explanation": "Seeds need water, air and a suitable temperature to sprout. They can germinate even without soil or sunlight."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Seed Germination"
+          ],
+          "text": "Two sets of moist seeds are kept in the same way, except that the air is removed from the jar holding one set. Only the set with air sprouts. What does this show?",
+          "options": [
+            "Light is needed for germination",
+            "Soil is needed for germination",
+            "Seeds sprout better without water",
+            "Air is needed for germination"
+          ],
+          "correct": "D",
+          "explanation": "The only difference between the two sets was air, and only the set with air sprouted. So air is needed for seeds to germinate."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Life Cycles"
+          ],
+          "text": "Which is the correct order of stages in the life cycle of a frog?",
+          "options": [
+            "Tadpole, egg, adult frog, young frog",
+            "Egg, young frog, tadpole, adult frog",
+            "Egg, tadpole, young frog, adult frog",
+            "Adult frog, tadpole, egg, young frog"
+          ],
+          "correct": "C",
+          "explanation": "A frog lays eggs in water. Tadpoles hatch, grow into young frogs and then become adult frogs, which lay eggs again."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Life Cycles"
+          ],
+          "text": "The length of time from the birth to the death of a living being is called its:",
+          "options": [
+            "Habitat",
+            "Life span",
+            "Adaptation",
+            "Germination"
+          ],
+          "correct": "B",
+          "explanation": "Life span is how long a living being lives. Different organisms have very different life spans."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Living and Non-living Things"
+          ],
+          "text": "A car moves and uses fuel, yet it is not a living thing. Which reason best explains this?",
+          "options": [
+            "It is too big and heavy to be alive",
+            "It moves only on roads and highways",
+            "It is painted in bright colours",
+            "It cannot grow or reproduce on its own"
+          ],
+          "correct": "D",
+          "explanation": "Moving and using energy alone do not make something alive. Living beings also grow, respire, respond, excrete and reproduce, which a car cannot do."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Seed Germination"
+          ],
+          "text": "Lata keeps one set of moist seeds in a dark cupboard and another in sunlight, with the same air, water and temperature. Both sets sprout. What can she conclude?",
+          "options": [
+            "Light is not necessary for seeds to germinate",
+            "Light is necessary for seeds to germinate",
+            "Seeds need darkness in order to germinate",
+            "Water is not necessary for seeds to germinate"
+          ],
+          "correct": "A",
+          "explanation": "Seeds sprouted both in light and in the dark, so light is not needed for germination. The seedlings will need light later to make food."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Nature's Treasures",
+      "topics": [
+        "Air",
+        "Water and Sunlight",
+        "Soil and Forests",
+        "Renewable and Non-renewable Resources",
+        "Conserving Natural Resources"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Air"
+          ],
+          "text": "Which gas makes up the largest part of the air around us?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Water vapour"
+          ],
+          "correct": "C",
+          "explanation": "Nitrogen makes up about 78% of air. Oxygen is about 21%, and other gases make up the rest."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Air"
+          ],
+          "text": "Which gas in the air do we need to breathe in to stay alive?",
+          "options": [
+            "Nitrogen",
+            "Oxygen",
+            "Carbon dioxide",
+            "Helium"
+          ],
+          "correct": "B",
+          "explanation": "Our body uses oxygen to get energy from food. We breathe out carbon dioxide."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Water and Sunlight"
+          ],
+          "text": "What is the main source of energy for life on Earth?",
+          "options": [
+            "The Moon",
+            "Coal",
+            "The Sun",
+            "Volcanoes"
+          ],
+          "correct": "C",
+          "explanation": "Plants use sunlight to make food, and animals depend on plants. So almost all life on Earth depends on the Sun's energy."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Renewable and Non-renewable Resources"
+          ],
+          "text": "Things found in nature that people use, such as air, water and soil, are called:",
+          "options": [
+            "Man-made goods",
+            "Waste materials",
+            "Synthetic materials",
+            "Natural resources"
+          ],
+          "correct": "D",
+          "explanation": "Natural resources come from nature and are not made by people. Air, water, soil, sunlight and forests are examples."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Renewable and Non-renewable Resources"
+          ],
+          "text": "Which of these is a non-renewable resource?",
+          "options": [
+            "Sunlight",
+            "Coal",
+            "Wind",
+            "Ocean waves"
+          ],
+          "correct": "B",
+          "explanation": "Coal takes millions of years to form and will run out if we use it up. Sunlight, wind and waves are renewed naturally."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Renewable and Non-renewable Resources"
+          ],
+          "text": "Coal and petroleum are called fossil fuels because they:",
+          "options": [
+            "Formed from remains of plants and animals over millions of years",
+            "Are made in big factories by melting down lots of old plastic bottles",
+            "Are found only on the Moon and nowhere on the Earth",
+            "Form again within a few days after they are burnt up"
+          ],
+          "correct": "A",
+          "explanation": "Fossil fuels formed from ancient living things buried deep under the Earth for millions of years."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Conserving Natural Resources"
+          ],
+          "text": "Which of these is a good way to save water at home?",
+          "options": [
+            "Washing the car with a running hose every day",
+            "Leaving a leaking tap unrepaired",
+            "Mopping the floor many times a day with fresh water",
+            "Turning off the tap while brushing teeth"
+          ],
+          "correct": "D",
+          "explanation": "Closing the tap when it is not needed saves many litres of water each day. Leaks and running hoses waste water."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Soil and Forests"
+          ],
+          "text": "How do the roots of trees help protect the soil?",
+          "options": [
+            "They make the soil dry and loose so it blows away",
+            "They push the soil down into rivers and streams",
+            "They hold the soil together and reduce soil erosion",
+            "They remove all the minerals and water from the soil"
+          ],
+          "correct": "C",
+          "explanation": "Roots bind the soil so that wind and rain cannot easily carry it away. This is why cutting trees can lead to soil erosion."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Air"
+          ],
+          "text": "Moving air (wind) is a natural resource. Which of these is a use of wind?",
+          "options": [
+            "Turning windmills to generate electricity",
+            "Making coal from buried trees",
+            "Forming petroleum deep under the sea floor",
+            "Melting iron to make steel"
+          ],
+          "correct": "A",
+          "explanation": "Wind turns the blades of windmills, which can generate electricity, pump water or grind grain."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Renewable and Non-renewable Resources",
+            "Water and Sunlight"
+          ],
+          "text": "Why is sunlight called a renewable resource while petroleum is called non-renewable?",
+          "options": [
+            "Sunlight can be stored in bottles, but petroleum cannot be stored at all",
+            "Sunlight comes every day, but petroleum takes millions of years to form",
+            "Petroleum is made fresh every year, while sunlight will soon run out",
+            "Sunlight reaches only a few countries, while petroleum is found everywhere"
+          ],
+          "correct": "B",
+          "explanation": "A renewable resource is replaced naturally and will not run out soon. Petroleum we use now cannot be replaced in our lifetime."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Soil and Forests",
+            "Conserving Natural Resources"
+          ],
+          "text": "People in a village cut down most of the trees on a nearby hillside. Which problem is most likely to follow?",
+          "options": [
+            "The soil becomes more fertile than before",
+            "Rainwater washes away the top layer of soil",
+            "More wild animals come to live on the hill",
+            "The hill gets more shade than before"
+          ],
+          "correct": "B",
+          "explanation": "Without tree roots to hold it, the fertile topsoil is easily washed away by rain. Forests help conserve soil."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Beyond Earth",
+      "topics": [
+        "Stars and Constellations",
+        "The Sun and the Solar System",
+        "Planets",
+        "Asteroids and Comets",
+        "Exploring Space"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "The Sun and the Solar System"
+          ],
+          "text": "The Sun is a:",
+          "options": [
+            "Planet",
+            "Moon",
+            "Comet",
+            "Star"
+          ],
+          "correct": "D",
+          "explanation": "The Sun is a star, a huge ball of hot gases that gives out its own light and heat. It looks bigger than other stars because it is much closer to us."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Planets"
+          ],
+          "text": "How many planets are there in our solar system?",
+          "options": [
+            "8",
+            "7",
+            "9",
+            "10"
+          ],
+          "correct": "A",
+          "explanation": "Our solar system has eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Planets"
+          ],
+          "text": "Which planet is closest to the Sun?",
+          "options": [
+            "Venus",
+            "Earth",
+            "Mercury",
+            "Mars"
+          ],
+          "correct": "C",
+          "explanation": "Mercury is the planet nearest to the Sun. Venus is second and Earth is third."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Stars and Constellations"
+          ],
+          "text": "A group of stars that forms a recognisable pattern in the night sky is called a:",
+          "options": [
+            "Asteroid belt",
+            "Satellite",
+            "Comet",
+            "Constellation"
+          ],
+          "correct": "D",
+          "explanation": "A constellation is a group of stars that seems to form a shape. People have given them names such as the Great Bear and Orion."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Planets"
+          ],
+          "text": "Which is the largest planet in our solar system?",
+          "options": [
+            "Saturn",
+            "Jupiter",
+            "Earth",
+            "Neptune"
+          ],
+          "correct": "B",
+          "explanation": "Jupiter is the biggest planet, much larger than Earth. Saturn is the second largest."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "The Sun and the Solar System"
+          ],
+          "text": "The Moon is called a natural satellite of the Earth. This means that the Moon:",
+          "options": [
+            "Makes its own light",
+            "Moves around Mars",
+            "Moves around the Earth",
+            "Is a star like the Sun"
+          ],
+          "correct": "C",
+          "explanation": "A satellite is a body that moves around a planet. The Moon goes around the Earth and shines by reflecting sunlight."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Stars and Constellations"
+          ],
+          "text": "The Saptarishi is a group of seven bright stars. It is part of which constellation?",
+          "options": [
+            "Ursa Major (Great Bear)",
+            "Orion (Hunter)",
+            "Leo (Lion)",
+            "Scorpius (Scorpion)"
+          ],
+          "correct": "A",
+          "explanation": "The seven bright stars of the Saptarishi, also called the Big Dipper, belong to the constellation Ursa Major."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Asteroids and Comets"
+          ],
+          "text": "Where is the asteroid belt found in our solar system?",
+          "options": [
+            "Between the orbits of Earth and Mars",
+            "Between the orbits of Mars and Jupiter",
+            "Between the orbits of Venus and Earth",
+            "Between the orbits of Mercury and Venus"
+          ],
+          "correct": "B",
+          "explanation": "Most asteroids, which are rocky bodies smaller than planets, move around the Sun in a belt between Mars and Jupiter."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Exploring Space"
+          ],
+          "text": "India's Chandrayaan missions were sent to study which body?",
+          "options": [
+            "The Moon",
+            "The Sun",
+            "Mars",
+            "Jupiter"
+          ],
+          "correct": "A",
+          "explanation": "Chandra means Moon, and the Chandrayaan missions explored the Moon. Chandrayaan-3 landed in the Moon's south polar region in 2023."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Stars and Constellations"
+          ],
+          "text": "The pole star (Dhruva tara) seems to stay in almost the same place in the sky all night. Why?",
+          "options": [
+            "It is the star closest to the Earth, so it never seems to move",
+            "It is the brightest of all the stars in the night sky",
+            "It lies almost in line with the Earth's axis, above the North Pole",
+            "It moves around the Earth together with the Moon, at the same speed"
+          ],
+          "correct": "C",
+          "explanation": "As the Earth spins, stars seem to move across the sky. The pole star lies almost in line with the Earth's axis, so it hardly seems to move."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Asteroids and Comets"
+          ],
+          "text": "In which direction does the long glowing tail of a comet point?",
+          "options": [
+            "Towards the Sun",
+            "Towards the Earth",
+            "Always towards the planet Jupiter",
+            "Away from the Sun"
+          ],
+          "correct": "D",
+          "explanation": "As a comet comes near the Sun, heat and the flow of particles from the Sun push gas and dust away, so its tail points away from the Sun."
+        }
+      ]
+    }
+  ]
+}

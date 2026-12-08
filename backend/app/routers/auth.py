@@ -18,6 +18,8 @@ limiter = Limiter(key_func=get_remote_address, enabled=False)
 
 # ---------------------------------------------------------------------------
 # Use case 1: USER REGISTRATION (Signup)
+# S-012: a teacher also gives full name, school and mobile (validated in SignupRequest)
+# and starts pending (approved_at NULL) until an admin approves them (UC 33).
 # ---------------------------------------------------------------------------
 @router.post("/signup", response_model=schemas.SignupResponse, status_code=status.HTTP_201_CREATED)
 def signup(payload: schemas.SignupRequest, request: Request, db: Session = Depends(get_db)):
@@ -30,6 +32,9 @@ def signup(payload: schemas.SignupRequest, request: Request, db: Session = Depen
         hashed_password=security.hash_password(payload.password),
         role=payload.role,
         is_verified=False,
+        full_name=payload.full_name,
+        school_name=payload.school_name,
+        mobile=payload.mobile,
     )
     db.add(user)
     db.commit()
@@ -46,7 +51,8 @@ def signup(payload: schemas.SignupRequest, request: Request, db: Session = Depen
     db.add(token)
     db.commit()
 
-    log_action(db, request, "SIGNUP", user.email)
+    # Never the mobile, name or school in the audit detail (S-012 UC 33 rule 6).
+    log_action(db, request, "SIGNUP", user.email, f"role={user.role.value}")
     # In production this token is emailed as a link: /verify-email?token=...
     response = schemas.SignupResponse.model_validate(user)
     response.verification_token = token.token
@@ -226,3 +232,19 @@ def reset_password(payload: schemas.ResetPasswordRequest, request: Request, db: 
 @router.get("/me", response_model=schemas.UserOut)
 def get_me(current_user: models.User = Depends(get_current_user)):
     return current_user
+
+
+MIN_WHATSAPP_DIGITS = 10
+
+
+# ---------------------------------------------------------------------------
+# Use case 6: RBAC (pending teacher contact)
+# Any logged-in teacher, pending or approved. Deliberately NOT require_roles(teacher),
+# which blocks pending teachers (ADR-006).
+# ---------------------------------------------------------------------------
+@router.get("/approval-contact", response_model=schemas.ApprovalContactOut)
+def approval_contact(current_user: models.User = Depends(get_current_user)):
+    if current_user.role != models.RoleEnum.teacher:
+        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Requires one of roles: teacher")
+    digits = "".join(ch for ch in settings.admin_whatsapp if ch.isascii() and ch.isdigit())
+    return schemas.ApprovalContactOut(whatsapp=digits if len(digits) >= MIN_WHATSAPP_DIGITS else None)

@@ -1,0 +1,1803 @@
+{
+  "grade": 6,
+  "subject": {
+    "slug": "maths",
+    "name": "Mathematics",
+    "sort_order": 1
+  },
+  "source": "NCERT Ganita Prakash Class 6 (2024-25)",
+  "note": "Original questions written for LearnLoop; chapter/topic names to verify against the NCERT book",
+  "chapters": [
+    {
+      "number": 1,
+      "name": "Patterns in Mathematics",
+      "topics": [
+        "Patterns in Numbers",
+        "Visualising Number Sequences",
+        "Relations among Number Sequences",
+        "Patterns in Shapes"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Patterns in Numbers",
+            "Visualising Number Sequences"
+          ],
+          "text": "The triangular numbers are 1, 3, 6, 10, 15, ... What is the next triangular number?",
+          "options": [
+            "20",
+            "25",
+            "21",
+            "18"
+          ],
+          "correct": "C",
+          "explanation": "Each triangular number is found by adding the next counting number. 15 + 6 = 21, which can be arranged as a triangle of dots with 6 dots in the bottom row."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Patterns in Numbers"
+          ],
+          "text": "Which of these numbers is a square number?",
+          "options": [
+            "24",
+            "36",
+            "18",
+            "50"
+          ],
+          "correct": "B",
+          "explanation": "A square number is a number multiplied by itself. 36 = 6 × 6, so 36 dots can be arranged in a 6 by 6 square. None of the other numbers can."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Patterns in Numbers"
+          ],
+          "text": "What is the next number in the sequence of powers of 2: 1, 2, 4, 8, 16, ...?",
+          "options": [
+            "24",
+            "20",
+            "18",
+            "32"
+          ],
+          "correct": "D",
+          "explanation": "In the powers of 2, each number is double the one before it. 16 × 2 = 32."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Patterns in Shapes"
+          ],
+          "text": "In the sequence of regular polygons (triangle, square, pentagon, hexagon, ...), how many sides does the shape after the hexagon have?",
+          "options": [
+            "8",
+            "6",
+            "5",
+            "7"
+          ],
+          "correct": "D",
+          "explanation": "Each shape in this sequence has one more side than the one before. A hexagon has 6 sides, so the next shape (a heptagon) has 7 sides."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Relations among Number Sequences"
+          ],
+          "text": "What is the sum of the first 6 odd numbers, 1 + 3 + 5 + 7 + 9 + 11?",
+          "options": [
+            "30",
+            "42",
+            "36",
+            "25"
+          ],
+          "correct": "C",
+          "explanation": "Adding the first n odd numbers always gives n × n. For the first 6 odd numbers the sum is 6 × 6 = 36."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Patterns in Numbers"
+          ],
+          "text": "The cube numbers are 1, 8, 27, 64, ... What is the next cube number?",
+          "options": [
+            "100",
+            "81",
+            "216",
+            "125"
+          ],
+          "correct": "D",
+          "explanation": "Cube numbers are 1 × 1 × 1, 2 × 2 × 2, 3 × 3 × 3, 4 × 4 × 4, and so on. The next one is 5 × 5 × 5 = 125."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Patterns in Numbers"
+          ],
+          "text": "In the Virahanka number sequence 1, 2, 3, 5, 8, 13, ..., each number is the sum of the two numbers before it. What is the next number?",
+          "options": [
+            "18",
+            "26",
+            "20",
+            "21"
+          ],
+          "correct": "D",
+          "explanation": "Add the last two numbers: 8 + 13 = 21."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Relations among Number Sequences"
+          ],
+          "text": "What is the value of 1 + 2 + 3 + 4 + 5 + 4 + 3 + 2 + 1?",
+          "options": [
+            "15",
+            "25",
+            "30",
+            "20"
+          ],
+          "correct": "B",
+          "explanation": "Counting up from 1 to a number and back down to 1 always gives that number multiplied by itself. Here 1 up to 5 and back gives 5 × 5 = 25."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Relations among Number Sequences"
+          ],
+          "text": "What kind of number do you always get when you add two consecutive triangular numbers, such as 6 + 10?",
+          "options": [
+            "A cube number",
+            "A square number",
+            "A prime number",
+            "An odd number"
+          ],
+          "correct": "B",
+          "explanation": "Two consecutive triangular numbers fit together to make a square: 1 + 3 = 4, 3 + 6 = 9, 6 + 10 = 16. The sum is always a square number."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Patterns in Shapes",
+            "Relations among Number Sequences"
+          ],
+          "text": "Six points are placed at the corners of a regular hexagon, and every point is joined to every other point by a straight line. How many lines are drawn in total?",
+          "options": [
+            "12",
+            "18",
+            "15",
+            "30"
+          ],
+          "correct": "C",
+          "explanation": "Each of the 6 points joins to the other 5, giving 6 × 5 = 30, but every line is counted twice, so there are 30 ÷ 2 = 15 lines. The counts 0, 1, 3, 6, 10, 15 for 1 to 6 points are the triangular numbers."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Patterns in Shapes"
+          ],
+          "text": "In the Koch snowflake sequence, the first shape is a triangle with 3 sides. At each step, every side is replaced by 4 smaller sides. How many sides does the third shape in the sequence have?",
+          "options": [
+            "48",
+            "36",
+            "24",
+            "192"
+          ],
+          "correct": "A",
+          "explanation": "The number of sides is multiplied by 4 at each step: 3, then 3 × 4 = 12, then 12 × 4 = 48."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Lines and Angles",
+      "topics": [
+        "Points, Lines and Rays",
+        "Line Segments",
+        "Angles",
+        "Measuring Angles",
+        "Types of Angles"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Line Segments"
+          ],
+          "text": "How many endpoints does a line segment have?",
+          "options": [
+            "2",
+            "0",
+            "1",
+            "Infinitely many"
+          ],
+          "correct": "A",
+          "explanation": "A line segment is the shortest path between two points, and it stops at both of them. So it has exactly 2 endpoints."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Points, Lines and Rays"
+          ],
+          "text": "Which of these starts at one point and goes on endlessly in only one direction?",
+          "options": [
+            "A line",
+            "A ray",
+            "A line segment",
+            "A point"
+          ],
+          "correct": "B",
+          "explanation": "A ray has a starting point and extends forever in one direction, like a beam of light from a torch. A line goes on endlessly in both directions, and a line segment has two endpoints."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Types of Angles"
+          ],
+          "text": "What is the measure of a right angle?",
+          "options": [
+            "180°",
+            "90°",
+            "45°",
+            "360°"
+          ],
+          "correct": "B",
+          "explanation": "A right angle is a quarter of a full turn. A full turn is 360°, so a right angle is 360° ÷ 4 = 90°."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Types of Angles"
+          ],
+          "text": "An angle measures 35°. What type of angle is it?",
+          "options": [
+            "Acute angle",
+            "Obtuse angle",
+            "Right angle",
+            "Reflex angle"
+          ],
+          "correct": "A",
+          "explanation": "An angle smaller than a right angle (less than 90°) is called an acute angle. 35° is less than 90°."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Points, Lines and Rays"
+          ],
+          "text": "How many different straight lines can be drawn through two given points?",
+          "options": [
+            "Exactly two",
+            "Exactly one",
+            "None",
+            "Infinitely many"
+          ],
+          "correct": "B",
+          "explanation": "Through any two different points there is exactly one straight line. Many lines can pass through a single point, but only one passes through both."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Measuring Angles"
+          ],
+          "text": "Through how many degrees does the minute hand of a clock turn in 15 minutes?",
+          "options": [
+            "90°",
+            "15°",
+            "45°",
+            "180°"
+          ],
+          "correct": "A",
+          "explanation": "The minute hand makes a full turn of 360° in 60 minutes. 15 minutes is a quarter of an hour, so it turns 360° ÷ 4 = 90°."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Types of Angles"
+          ],
+          "text": "An angle measures 210°. What type of angle is it?",
+          "options": [
+            "Obtuse angle",
+            "Reflex angle",
+            "Straight angle",
+            "Acute angle"
+          ],
+          "correct": "B",
+          "explanation": "An angle greater than a straight angle (180°) but less than a full turn (360°) is called a reflex angle. 210° lies between 180° and 360°."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Angles"
+          ],
+          "text": "An angle is named ABC. Which point is its vertex?",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "The midpoint of A and C"
+          ],
+          "correct": "A",
+          "explanation": "When an angle is named with three letters, the middle letter is always the vertex, the point where the two arms meet. So the vertex of angle ABC is B."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Angles",
+            "Types of Angles"
+          ],
+          "text": "How many right angles together make one full turn?",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "6"
+          ],
+          "correct": "B",
+          "explanation": "A full turn is 360° and a right angle is 90°. 360 ÷ 90 = 4, so four right angles make a full turn."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Measuring Angles"
+          ],
+          "text": "What is the smaller angle between the hour hand and the minute hand of a clock at exactly 4 o'clock?",
+          "options": [
+            "90°",
+            "150°",
+            "120°",
+            "240°"
+          ],
+          "correct": "C",
+          "explanation": "The 12 numbers on a clock divide 360° into 12 parts of 30° each. At 4 o'clock the hands are 4 numbers apart, so the angle is 4 × 30° = 120°. The other side of the clock gives the larger angle, 240°."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Measuring Angles",
+            "Types of Angles"
+          ],
+          "text": "A ray divides a straight angle into two angles. One of them measures 65°. What is the measure of the other angle?",
+          "options": [
+            "125°",
+            "25°",
+            "295°",
+            "115°"
+          ],
+          "correct": "D",
+          "explanation": "A straight angle measures 180°, so the two angles must add up to 180°. 180° - 65° = 115°."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Number Play",
+      "topics": [
+        "Supercells",
+        "Playing with Digits",
+        "Palindromic Numbers",
+        "Kaprekar's Magic Number",
+        "Collatz Conjecture",
+        "Mental Maths and Estimation"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Palindromic Numbers"
+          ],
+          "text": "Which of these numbers is a palindrome?",
+          "options": [
+            "4545",
+            "4455",
+            "4554",
+            "5454"
+          ],
+          "correct": "C",
+          "explanation": "A palindrome reads the same from left to right and from right to left. 4554 reversed is still 4554, but the others change when reversed."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Kaprekar's Magic Number"
+          ],
+          "text": "Take any 4-digit number whose digits are not all the same. Repeatedly subtract the smallest number you can make from its digits from the largest one. Which number do you always reach?",
+          "options": [
+            "1729",
+            "6174",
+            "6147",
+            "4617"
+          ],
+          "correct": "B",
+          "explanation": "This is Kaprekar's discovery: the process always reaches 6174, and then 7641 - 1467 = 6174 keeps repeating. 6174 is called Kaprekar's constant."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Supercells"
+          ],
+          "text": "A cell in a row is a supercell if its number is greater than the numbers in all the cells next to it. In the row 12, 45, 30, 28, 51, 7, which of these numbers is a supercell?",
+          "options": [
+            "30",
+            "28",
+            "45",
+            "12"
+          ],
+          "correct": "C",
+          "explanation": "45 is bigger than both its neighbours, 12 and 30, so it is a supercell. 12 is smaller than 45, 30 is smaller than 45, and 28 is smaller than both 30 and 51."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Playing with Digits"
+          ],
+          "text": "What is the sum of the digits of 4072?",
+          "options": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "correct": "C",
+          "explanation": "Add each digit: 4 + 0 + 7 + 2 = 13."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Playing with Digits"
+          ],
+          "text": "What is the largest 3-digit number whose digits add up to 10?",
+          "options": [
+            "901",
+            "910",
+            "820",
+            "999"
+          ],
+          "correct": "B",
+          "explanation": "To make the number as large as possible, put the biggest possible digit first: 9. The other two digits must add to 1, and putting the 1 before the 0 gives 910."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Palindromic Numbers"
+          ],
+          "text": "Reverse the digits of 47 and add the result to 47. What number do you get?",
+          "options": [
+            "111",
+            "141",
+            "121",
+            "131"
+          ],
+          "correct": "C",
+          "explanation": "47 reversed is 74, and 47 + 74 = 121. The result is a palindrome, which often happens with this reverse-and-add process."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Collatz Conjecture"
+          ],
+          "text": "In the Collatz sequence, an even number is halved and an odd number is multiplied by 3 and then increased by 1. Starting from 6, what are the next three numbers?",
+          "options": [
+            "3, 9, 4",
+            "12, 6, 3",
+            "3, 10, 5",
+            "3, 10, 20"
+          ],
+          "correct": "C",
+          "explanation": "6 is even, so halve it to get 3. 3 is odd, so 3 × 3 + 1 = 10. 10 is even, so halve it to get 5."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Kaprekar's Magic Number"
+          ],
+          "text": "Start with 3524. Subtract the smallest number that can be made from its digits from the largest number that can be made from its digits. What is the result?",
+          "options": [
+            "3087",
+            "3187",
+            "2987",
+            "3097"
+          ],
+          "correct": "A",
+          "explanation": "The largest number from the digits is 5432 and the smallest is 2345. 5432 - 2345 = 3087."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Mental Maths and Estimation"
+          ],
+          "text": "Which is the closest estimate of 397 + 512?",
+          "options": [
+            "800",
+            "900",
+            "1000",
+            "700"
+          ],
+          "correct": "B",
+          "explanation": "Round each number to the nearest hundred: 397 is about 400 and 512 is about 500. 400 + 500 = 900 (the exact answer is 909)."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Collatz Conjecture"
+          ],
+          "text": "Using the Collatz rule (halve an even number; multiply an odd number by 3 and add 1), what is the largest number reached in the sequence that starts at 7?",
+          "options": [
+            "34",
+            "40",
+            "22",
+            "52"
+          ],
+          "correct": "D",
+          "explanation": "The sequence is 7, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1. The largest number in it is 52."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Supercells"
+          ],
+          "text": "A row has 5 cells, each with a different number. A supercell is a cell whose number is greater than the numbers in all the cells next to it. What is the greatest number of supercells this row can have?",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "3"
+          ],
+          "correct": "D",
+          "explanation": "Two cells next to each other cannot both be supercells, because one of them must be smaller. So at most cells 1, 3 and 5 can be supercells, for example in the row 9, 1, 8, 2, 7."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Data Handling and Presentation",
+      "topics": [
+        "Collecting and Organising Data",
+        "Tally Marks and Frequency Tables",
+        "Pictographs",
+        "Bar Graphs"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Tally Marks and Frequency Tables"
+          ],
+          "text": "A tally shows two complete bundles of five and then three single lines. What number does it show?",
+          "options": [
+            "10",
+            "23",
+            "13",
+            "8"
+          ],
+          "correct": "C",
+          "explanation": "Each bundle of tally marks stands for 5. Two bundles make 10, and 3 more lines make 10 + 3 = 13."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Pictographs"
+          ],
+          "text": "In a pictograph, one picture of a book stands for 5 books. How many books do 6 pictures stand for?",
+          "options": [
+            "11",
+            "6",
+            "35",
+            "30"
+          ],
+          "correct": "D",
+          "explanation": "Each picture means 5 books, so 6 pictures mean 6 × 5 = 30 books. Always read the key of a pictograph first."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Bar Graphs"
+          ],
+          "text": "In a bar graph, what does the length of each bar show?",
+          "options": [
+            "The name of the category",
+            "The value or frequency for that category",
+            "The colour used for the data",
+            "The order in which the data was collected"
+          ],
+          "correct": "B",
+          "explanation": "In a bar graph, a longer bar means a larger value. The length of each bar, read against the scale, tells us the value or frequency for that category."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Tally Marks and Frequency Tables"
+          ],
+          "text": "In a set of data, what is the frequency of a value?",
+          "options": [
+            "The number of times the value occurs",
+            "The largest value in the data",
+            "The value that was collected first",
+            "The difference between the largest and smallest values"
+          ],
+          "correct": "A",
+          "explanation": "Frequency means how many times something occurs. A frequency table lists each value together with the number of times it appears."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Pictographs"
+          ],
+          "text": "In a pictograph, one full circle stands for 10 students. How many students do three and a half circles stand for?",
+          "options": [
+            "30",
+            "35",
+            "40",
+            "13"
+          ],
+          "correct": "B",
+          "explanation": "Three full circles stand for 3 × 10 = 30 students, and half a circle stands for half of 10, which is 5. So the total is 30 + 5 = 35."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Bar Graphs"
+          ],
+          "text": "A bar graph uses the scale 1 unit = 20 students. A bar is four and a half units tall. How many students does it show?",
+          "options": [
+            "90",
+            "80",
+            "45",
+            "100"
+          ],
+          "correct": "A",
+          "explanation": "Four units show 4 × 20 = 80 students, and half a unit shows 10 more. So the bar shows 80 + 10 = 90 students."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Collecting and Organising Data",
+            "Tally Marks and Frequency Tables"
+          ],
+          "text": "Ten students named their favourite fruit: mango, apple, mango, banana, mango, apple, grapes, mango, banana, apple. Which fruit is the most popular?",
+          "options": [
+            "Mango",
+            "Apple",
+            "Banana",
+            "Grapes"
+          ],
+          "correct": "A",
+          "explanation": "Count each fruit: mango 4, apple 3, banana 2, grapes 1. Mango has the highest frequency, so it is the most popular."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Tally Marks and Frequency Tables"
+          ],
+          "text": "In a frequency table of shoe sizes, size 4 has frequency 6, size 5 has frequency 9 and size 6 has frequency 5. How many students were surveyed?",
+          "options": [
+            "15",
+            "20",
+            "14",
+            "9"
+          ],
+          "correct": "B",
+          "explanation": "Each student is counted once, so add all the frequencies: 6 + 9 + 5 = 20 students."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Pictographs"
+          ],
+          "text": "In a pictograph, one symbol stands for 4 cars. How many symbols are needed to show 18 cars?",
+          "options": [
+            "4 symbols",
+            "5 symbols",
+            "18 symbols",
+            "4 and a half symbols"
+          ],
+          "correct": "D",
+          "explanation": "18 ÷ 4 = 4 with 2 left over. Four symbols show 16 cars, and the remaining 2 cars are half of 4, so we draw half a symbol."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Bar Graphs"
+          ],
+          "text": "A bar graph shows the books read by three classes: Class A 45, Class B 60 and Class C 30. The scale is 1 unit = 15 books. How many units taller is Class B's bar than Class C's bar?",
+          "options": [
+            "30 units",
+            "4 units",
+            "2 units",
+            "1 unit"
+          ],
+          "correct": "C",
+          "explanation": "Class B's bar is 60 ÷ 15 = 4 units tall and Class C's bar is 30 ÷ 15 = 2 units tall. The difference is 4 - 2 = 2 units."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Bar Graphs"
+          ],
+          "text": "The values 120, 250, 380 and 410 are to be shown in a bar graph that is only 10 units tall. Which scale lets every bar fit within 10 units?",
+          "options": [
+            "1 unit = 10",
+            "1 unit = 20",
+            "1 unit = 25",
+            "1 unit = 50"
+          ],
+          "correct": "D",
+          "explanation": "The tallest bar is for 410. With 1 unit = 50 it is 410 ÷ 50 = 8.2 units, which fits. With the other scales it would be 41, 20.5 or 16.4 units, all taller than 10."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Prime Time",
+      "topics": [
+        "Common Multiples and Common Factors",
+        "Prime Numbers",
+        "Co-prime Numbers",
+        "Prime Factorisation",
+        "Divisibility Tests"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Prime Numbers"
+          ],
+          "text": "Which of these numbers is a prime number?",
+          "options": [
+            "21",
+            "29",
+            "27",
+            "33"
+          ],
+          "correct": "B",
+          "explanation": "A prime number has exactly two factors, 1 and itself. 29 has only these two factors, while 21 = 3 × 7, 27 = 3 × 9 and 33 = 3 × 11."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Prime Numbers"
+          ],
+          "text": "What is the only even prime number?",
+          "options": [
+            "4",
+            "2",
+            "0",
+            "6"
+          ],
+          "correct": "B",
+          "explanation": "2 has exactly two factors, 1 and 2, so it is prime. Every other even number can be divided by 2, so it has more than two factors."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Divisibility Tests"
+          ],
+          "text": "A number is divisible by 5 when its last digit is:",
+          "options": [
+            "0 or 5",
+            "5 only",
+            "an even digit",
+            "1 or 5"
+          ],
+          "correct": "A",
+          "explanation": "Multiples of 5 always end in 0 or 5, for example 10, 15, 20, 25. So we only need to look at the last digit."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Common Multiples and Common Factors"
+          ],
+          "text": "In the Idli-Vada game, players count 1, 2, 3, ... and say 'idli' for multiples of 3, 'vada' for multiples of 5, and 'idli-vada' for numbers that are multiples of both. What is the first number replaced by 'idli-vada'?",
+          "options": [
+            "15",
+            "8",
+            "30",
+            "45"
+          ],
+          "correct": "A",
+          "explanation": "We need the smallest number that is a multiple of both 3 and 5. The multiples of 3 are 3, 6, 9, 12, 15, ... and the multiples of 5 are 5, 10, 15, ... The first common one is 15."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Prime Factorisation"
+          ],
+          "text": "What is the prime factorisation of 60?",
+          "options": [
+            "2 × 3 × 10",
+            "4 × 15",
+            "2 × 2 × 3 × 5",
+            "2 × 2 × 15"
+          ],
+          "correct": "C",
+          "explanation": "A prime factorisation uses only prime numbers. 60 = 2 × 30 = 2 × 2 × 15 = 2 × 2 × 3 × 5. The other choices include 10, 4 or 15, which are not prime."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Co-prime Numbers"
+          ],
+          "text": "Which pair of numbers is co-prime?",
+          "options": [
+            "12 and 18",
+            "9 and 21",
+            "14 and 35",
+            "8 and 15"
+          ],
+          "correct": "D",
+          "explanation": "Two numbers are co-prime if their only common factor is 1. 8 = 2 × 2 × 2 and 15 = 3 × 5 share no prime factor. The other pairs share 6, 3 and 7."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Divisibility Tests"
+          ],
+          "text": "Which of these numbers is divisible by 4?",
+          "options": [
+            "5318",
+            "2342",
+            "7316",
+            "9130"
+          ],
+          "correct": "C",
+          "explanation": "A number is divisible by 4 if the number formed by its last two digits is divisible by 4. In 7316 the last two digits make 16, which is divisible by 4; 18, 42 and 30 are not."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Common Multiples and Common Factors"
+          ],
+          "text": "What is the largest common factor of 24 and 36?",
+          "options": [
+            "6",
+            "4",
+            "72",
+            "12"
+          ],
+          "correct": "D",
+          "explanation": "The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24 and the factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36. The largest number in both lists is 12."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Prime Numbers"
+          ],
+          "text": "How many prime numbers are there between 1 and 20?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correct": "B",
+          "explanation": "The primes between 1 and 20 are 2, 3, 5, 7, 11, 13, 17 and 19. That is 8 prime numbers."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Divisibility Tests",
+            "Co-prime Numbers"
+          ],
+          "text": "A number is divisible by both 3 and 4. By which of these numbers must it also be divisible?",
+          "options": [
+            "24",
+            "9",
+            "12",
+            "7"
+          ],
+          "correct": "C",
+          "explanation": "3 and 4 are co-prime, so a number divisible by both must be divisible by 3 × 4 = 12. It need not be divisible by 24 or 9; for example, 12 itself is not."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Common Multiples and Common Factors"
+          ],
+          "text": "Two bells ring together at 9:00 am. One bell rings every 6 minutes and the other every 8 minutes. At what time will they next ring together?",
+          "options": [
+            "9:24 am",
+            "9:48 am",
+            "9:14 am",
+            "9:12 am"
+          ],
+          "correct": "A",
+          "explanation": "They ring together after a number of minutes that is a multiple of both 6 and 8. The smallest common multiple of 6 and 8 is 24, so they next ring together at 9:24 am."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Perimeter and Area",
+      "topics": [
+        "Perimeter",
+        "Area",
+        "Area of a Triangle",
+        "Exploring Area and Perimeter"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Perimeter"
+          ],
+          "text": "What is the perimeter of a rectangle that is 8 cm long and 5 cm wide?",
+          "options": [
+            "40 cm",
+            "13 cm",
+            "26 cm",
+            "30 cm"
+          ],
+          "correct": "C",
+          "explanation": "The perimeter is the total length of the boundary. For a rectangle it is 2 × (length + width) = 2 × (8 + 5) = 26 cm."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Perimeter"
+          ],
+          "text": "What is the perimeter of a square with sides of 7 m?",
+          "options": [
+            "49 m",
+            "14 m",
+            "21 m",
+            "28 m"
+          ],
+          "correct": "D",
+          "explanation": "A square has 4 equal sides, so its perimeter is 4 × side = 4 × 7 = 28 m."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Area"
+          ],
+          "text": "What is the area of a rectangle that is 9 cm long and 4 cm wide?",
+          "options": [
+            "26 sq cm",
+            "13 sq cm",
+            "72 sq cm",
+            "36 sq cm"
+          ],
+          "correct": "D",
+          "explanation": "The area of a rectangle is length × width = 9 × 4 = 36 sq cm. Area is measured in square units."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Area"
+          ],
+          "text": "What is the area of a square with sides of 5 cm?",
+          "options": [
+            "20 sq cm",
+            "25 sq cm",
+            "10 sq cm",
+            "30 sq cm"
+          ],
+          "correct": "B",
+          "explanation": "The area of a square is side × side = 5 × 5 = 25 sq cm. 20 cm would be its perimeter, not its area."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Perimeter"
+          ],
+          "text": "Arjun runs 4 times around a rectangular park that is 150 m long and 100 m wide. How far does he run in total?",
+          "options": [
+            "2000 m",
+            "1000 m",
+            "500 m",
+            "60000 m"
+          ],
+          "correct": "A",
+          "explanation": "One round is the perimeter: 2 × (150 + 100) = 500 m. Four rounds are 4 × 500 = 2000 m, which is 2 km."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Area of a Triangle"
+          ],
+          "text": "A rectangle 10 cm long and 6 cm wide is cut along one diagonal into two triangles. What is the area of one of these triangles?",
+          "options": [
+            "60 sq cm",
+            "16 sq cm",
+            "30 sq cm",
+            "32 sq cm"
+          ],
+          "correct": "C",
+          "explanation": "The diagonal cuts the rectangle into two equal triangles. The rectangle's area is 10 × 6 = 60 sq cm, so each triangle has half of it, 30 sq cm."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Perimeter"
+          ],
+          "text": "An equilateral triangle has a perimeter of 27 cm. How long is each side?",
+          "options": [
+            "7 cm",
+            "81 cm",
+            "9 cm",
+            "24 cm"
+          ],
+          "correct": "C",
+          "explanation": "An equilateral triangle has 3 equal sides, so each side is 27 ÷ 3 = 9 cm."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Area"
+          ],
+          "text": "A rectangle has an area of 48 sq cm and a length of 8 cm. What is its width?",
+          "options": [
+            "6 cm",
+            "4 cm",
+            "40 cm",
+            "16 cm"
+          ],
+          "correct": "A",
+          "explanation": "Area = length × width, so width = area ÷ length = 48 ÷ 8 = 6 cm."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Exploring Area and Perimeter"
+          ],
+          "text": "A square and a rectangle each have a perimeter of 20 cm. The rectangle is 6 cm long. Which shape has the larger area?",
+          "options": [
+            "The square, by 1 sq cm",
+            "The rectangle, by 1 sq cm",
+            "Both have the same area",
+            "The square, by 4 sq cm"
+          ],
+          "correct": "A",
+          "explanation": "The square has side 20 ÷ 4 = 5 cm, so its area is 25 sq cm. The rectangle's width is 10 - 6 = 4 cm, so its area is 6 × 4 = 24 sq cm. The square is larger by 1 sq cm."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Exploring Area and Perimeter"
+          ],
+          "text": "Each of these rectangles has an area of 24 sq cm. Which one has the greatest perimeter?",
+          "options": [
+            "2 cm by 12 cm",
+            "3 cm by 8 cm",
+            "1 cm by 24 cm",
+            "4 cm by 6 cm"
+          ],
+          "correct": "C",
+          "explanation": "The perimeters are 2 × (1 + 24) = 50 cm, 2 × (2 + 12) = 28 cm, 2 × (3 + 8) = 22 cm and 2 × (4 + 6) = 20 cm. Shapes with the same area can have very different perimeters; the long, thin one has the most."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Perimeter",
+            "Area"
+          ],
+          "text": "A square has an area of 64 sq m. What is its perimeter?",
+          "options": [
+            "16 m",
+            "64 m",
+            "256 m",
+            "32 m"
+          ],
+          "correct": "D",
+          "explanation": "The side of the square times itself is 64, so the side is 8 m because 8 × 8 = 64. The perimeter is 4 × 8 = 32 m."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Fractions",
+      "topics": [
+        "Fractional Units",
+        "Fractions on the Number Line",
+        "Mixed Fractions",
+        "Equivalent Fractions",
+        "Comparing Fractions",
+        "Adding and Subtracting Fractions"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Fractional Units"
+          ],
+          "text": "A roti is shared equally among 4 children. What fraction of the roti does each child get?",
+          "options": [
+            "4/1",
+            "1/2",
+            "1/4",
+            "3/4"
+          ],
+          "correct": "C",
+          "explanation": "When one whole is divided into 4 equal parts, each part is one-fourth, written 1/4."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Fractional Units",
+            "Comparing Fractions"
+          ],
+          "text": "Which of these fractional units is the largest?",
+          "options": [
+            "1/3",
+            "1/5",
+            "1/8",
+            "1/10"
+          ],
+          "correct": "A",
+          "explanation": "When a whole is divided into fewer equal parts, each part is bigger. Dividing into 3 parts gives bigger pieces than dividing into 5, 8 or 10 parts."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Equivalent Fractions"
+          ],
+          "text": "Which fraction is equivalent to 1/2?",
+          "options": [
+            "2/3",
+            "4/8",
+            "3/5",
+            "1/4"
+          ],
+          "correct": "B",
+          "explanation": "Multiplying the top and bottom of 1/2 by 4 gives 4/8. Both describe the same amount: half of the whole."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Mixed Fractions"
+          ],
+          "text": "How is 7/2 written as a mixed fraction?",
+          "options": [
+            "3 and 1/2",
+            "2 and 1/2",
+            "3 and 1/7",
+            "7 and 1/2"
+          ],
+          "correct": "A",
+          "explanation": "7 halves make 3 wholes (6 halves) with 1 half left over. So 7/2 = 3 and 1/2."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Equivalent Fractions"
+          ],
+          "text": "What is 18/24 in its simplest form?",
+          "options": [
+            "9/12",
+            "2/3",
+            "6/8",
+            "3/4"
+          ],
+          "correct": "D",
+          "explanation": "The largest number that divides both 18 and 24 is 6. 18 ÷ 6 = 3 and 24 ÷ 6 = 4, so the simplest form is 3/4. 9/12 and 6/8 are equal to it but can still be simplified."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Adding and Subtracting Fractions"
+          ],
+          "text": "What is 2/7 + 3/7?",
+          "options": [
+            "5/14",
+            "5/7",
+            "6/7",
+            "1/7"
+          ],
+          "correct": "B",
+          "explanation": "When the fractional units are the same, just add the number of units: 2 sevenths + 3 sevenths = 5 sevenths, which is 5/7. The denominator does not change."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Comparing Fractions"
+          ],
+          "text": "Which is greater, 3/4 or 5/8?",
+          "options": [
+            "5/8",
+            "They are equal",
+            "3/4",
+            "They cannot be compared"
+          ],
+          "correct": "C",
+          "explanation": "Write 3/4 with denominator 8: 3/4 = 6/8. Since 6/8 is more than 5/8, 3/4 is greater."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Adding and Subtracting Fractions"
+          ],
+          "text": "What is 1/2 + 1/3?",
+          "options": [
+            "2/5",
+            "5/6",
+            "1/5",
+            "2/6"
+          ],
+          "correct": "B",
+          "explanation": "Change both fractions to sixths: 1/2 = 3/6 and 1/3 = 2/6. Then 3/6 + 2/6 = 5/6. Adding the tops and bottoms separately (giving 2/5) is a common mistake."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Fractions on the Number Line"
+          ],
+          "text": "On a number line, the distance from 0 to 1 is divided into 5 equal parts. Which fraction is at the point 3 parts to the right of 0?",
+          "options": [
+            "1/3",
+            "3/5",
+            "3/4",
+            "5/3"
+          ],
+          "correct": "B",
+          "explanation": "Each part is 1/5 of the distance from 0 to 1. Three such parts make 3/5."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Mixed Fractions",
+            "Adding and Subtracting Fractions"
+          ],
+          "text": "What is 2 and 1/4 - 3/4?",
+          "options": [
+            "1 and 3/4",
+            "2 and 1/2",
+            "1 and 1/4",
+            "1 and 1/2"
+          ],
+          "correct": "D",
+          "explanation": "Write 2 and 1/4 as 9/4. Then 9/4 - 3/4 = 6/4, and 6/4 = 1 and 2/4 = 1 and 1/2."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Adding and Subtracting Fractions"
+          ],
+          "text": "Meena drank 1/4 litre of milk in the morning and 2/3 litre in the evening. How much milk did she drink in all?",
+          "options": [
+            "3/7 litre",
+            "11/12 litre",
+            "1 litre",
+            "10/12 litre"
+          ],
+          "correct": "B",
+          "explanation": "Use twelfths as the common unit: 1/4 = 3/12 and 2/3 = 8/12. Together that is 3/12 + 8/12 = 11/12 litre."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Playing with Constructions",
+      "topics": [
+        "Circles and Compass",
+        "Properties of Rectangles and Squares",
+        "Diagonals of Rectangles and Squares",
+        "Points Equidistant from Two Points"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Circles and Compass"
+          ],
+          "text": "Every point on a circle is the same distance from its centre. What is this distance called?",
+          "options": [
+            "The radius",
+            "The diameter",
+            "The circumference",
+            "The chord"
+          ],
+          "correct": "A",
+          "explanation": "The distance from the centre to any point on the circle is the radius. When you draw a circle with a compass, the opening of the compass is the radius."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Circles and Compass"
+          ],
+          "text": "A circle has a radius of 4 cm. What is its diameter?",
+          "options": [
+            "2 cm",
+            "4 cm",
+            "8 cm",
+            "16 cm"
+          ],
+          "correct": "C",
+          "explanation": "The diameter goes from one side of the circle to the other through the centre, so it is two radii long: 2 × 4 = 8 cm."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Properties of Rectangles and Squares"
+          ],
+          "text": "What is the measure of each angle of a rectangle?",
+          "options": [
+            "60°",
+            "90°",
+            "180°",
+            "45°"
+          ],
+          "correct": "B",
+          "explanation": "All four angles of a rectangle are right angles, so each one measures 90°."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Properties of Rectangles and Squares"
+          ],
+          "text": "Which statement is true for every square?",
+          "options": [
+            "All four sides are equal and every angle is 90°",
+            "Only opposite sides are equal and no angle is 90°",
+            "It has exactly two right angles",
+            "All its sides have different lengths"
+          ],
+          "correct": "A",
+          "explanation": "A square is a rectangle with all four sides equal. Like every rectangle, all its angles are right angles."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Diagonals of Rectangles and Squares"
+          ],
+          "text": "How many diagonals does a rectangle have?",
+          "options": [
+            "2",
+            "4",
+            "1",
+            "3"
+          ],
+          "correct": "A",
+          "explanation": "A diagonal joins two opposite corners. A rectangle has two pairs of opposite corners, so it has 2 diagonals."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Diagonals of Rectangles and Squares"
+          ],
+          "text": "Which statement is true about the two diagonals of every rectangle?",
+          "options": [
+            "They always meet at right angles",
+            "One is always twice as long as the other",
+            "They never cross each other",
+            "They are equal in length"
+          ],
+          "correct": "D",
+          "explanation": "The two diagonals of any rectangle are always equal in length. They meet at right angles only when the rectangle is a square."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Diagonals of Rectangles and Squares"
+          ],
+          "text": "The two diagonals of a square cross each other. What angle do they make where they cross?",
+          "options": [
+            "60°",
+            "45°",
+            "120°",
+            "90°"
+          ],
+          "correct": "D",
+          "explanation": "The diagonals of a square are perpendicular, which means they cross at right angles (90°)."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Points Equidistant from Two Points"
+          ],
+          "text": "With the compass kept at the same opening, an arc is drawn with centre A and another arc with centre B. The arcs cross at point P. What must be true about P?",
+          "options": [
+            "P lies on the line segment AB",
+            "P is twice as far from A as from B",
+            "P is the same distance from A as from B",
+            "P is the midpoint of AB"
+          ],
+          "correct": "C",
+          "explanation": "Both arcs were drawn with the same compass opening, so PA and PB both equal that opening. So P is equidistant from A and B."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Circles and Compass"
+          ],
+          "text": "A circle is drawn with a compass opened to 3 cm. Point Q lies inside the circle. Which of these could be the distance of Q from the centre?",
+          "options": [
+            "3 cm",
+            "4 cm",
+            "2 cm",
+            "6 cm"
+          ],
+          "correct": "C",
+          "explanation": "Points inside a circle are closer to the centre than the radius, which here is 3 cm. Only 2 cm is less than 3 cm; a point 3 cm away would be on the circle."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Diagonals of Rectangles and Squares"
+          ],
+          "text": "In rectangle ABCD, the diagonals AC and BD meet at point O. Diagonal AC is 10 cm long. What is the length of BO?",
+          "options": [
+            "10 cm",
+            "5 cm",
+            "20 cm",
+            "2.5 cm"
+          ],
+          "correct": "B",
+          "explanation": "The diagonals of a rectangle are equal, so BD is also 10 cm. They cut each other into halves, so BO = 10 ÷ 2 = 5 cm."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Diagonals of Rectangles and Squares",
+            "Properties of Rectangles and Squares"
+          ],
+          "text": "A diagonal is drawn in a square. What angle does it make with a side of the square at the corner where they meet?",
+          "options": [
+            "45°",
+            "90°",
+            "30°",
+            "60°"
+          ],
+          "correct": "A",
+          "explanation": "The diagonal of a square splits the 90° corner angle into two equal parts, so each part is 90° ÷ 2 = 45°."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Symmetry",
+      "topics": [
+        "Line of Symmetry",
+        "Multiple Lines of Symmetry",
+        "Rotational Symmetry",
+        "Angles of Symmetry"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Line of Symmetry"
+          ],
+          "text": "A figure is folded along a line and the two halves match exactly. What is this line called?",
+          "options": [
+            "A line of symmetry",
+            "A diagonal",
+            "A radius",
+            "A ray"
+          ],
+          "correct": "A",
+          "explanation": "A line that divides a figure into two halves that match exactly when folded is a line of symmetry. One half is the mirror image of the other."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Multiple Lines of Symmetry"
+          ],
+          "text": "How many lines of symmetry does a square have?",
+          "options": [
+            "2",
+            "1",
+            "8",
+            "4"
+          ],
+          "correct": "D",
+          "explanation": "A square has 4 lines of symmetry: 2 joining the midpoints of opposite sides and 2 along the diagonals."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Multiple Lines of Symmetry"
+          ],
+          "text": "How many lines of symmetry does an equilateral triangle have?",
+          "options": [
+            "3",
+            "1",
+            "0",
+            "6"
+          ],
+          "correct": "A",
+          "explanation": "An equilateral triangle has 3 lines of symmetry. Each one goes from a corner to the middle of the opposite side."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Multiple Lines of Symmetry"
+          ],
+          "text": "How many lines of symmetry does a circle have?",
+          "options": [
+            "Infinitely many",
+            "Only 1",
+            "Exactly 2",
+            "Exactly 4"
+          ],
+          "correct": "A",
+          "explanation": "Any line through the centre of a circle divides it into two matching halves. There are endless such lines, so a circle has infinitely many lines of symmetry."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Multiple Lines of Symmetry"
+          ],
+          "text": "How many lines of symmetry does a rectangle that is not a square have?",
+          "options": [
+            "4",
+            "2",
+            "1",
+            "0"
+          ],
+          "correct": "B",
+          "explanation": "A non-square rectangle has 2 lines of symmetry, joining the midpoints of opposite sides. Its diagonals are not lines of symmetry, because folding along a diagonal does not make the halves match."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Angles of Symmetry"
+          ],
+          "text": "What is the smallest angle of rotational symmetry of a square?",
+          "options": [
+            "45°",
+            "180°",
+            "360°",
+            "90°"
+          ],
+          "correct": "D",
+          "explanation": "A square looks exactly the same after a quarter turn. A quarter turn is 360° ÷ 4 = 90°."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Rotational Symmetry"
+          ],
+          "text": "Which of these shapes has rotational symmetry?",
+          "options": [
+            "A triangle with sides 5 cm, 5 cm and 3 cm",
+            "A rectangle 6 cm long and 3 cm wide",
+            "A semicircle",
+            "A triangle with sides 3 cm, 4 cm and 5 cm"
+          ],
+          "correct": "B",
+          "explanation": "A rectangle looks the same after a half turn (180°), so it has rotational symmetry. The two triangles and the semicircle only look the same after a full turn."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Angles of Symmetry"
+          ],
+          "text": "What are the angles of symmetry of an equilateral triangle?",
+          "options": [
+            "60°, 120° and 180°",
+            "90°, 180°, 270° and 360°",
+            "180° and 360°",
+            "120°, 240° and 360°"
+          ],
+          "correct": "D",
+          "explanation": "An equilateral triangle looks the same after every one-third of a full turn. 360° ÷ 3 = 120°, so its angles of symmetry are 120°, 240° and 360°."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Line of Symmetry"
+          ],
+          "text": "Which of these triangles has exactly one line of symmetry?",
+          "options": [
+            "A triangle with sides 6 cm, 6 cm and 6 cm",
+            "A triangle with sides 4 cm, 6 cm and 7 cm",
+            "A triangle with sides 3 cm, 4 cm and 5 cm",
+            "A triangle with sides 5 cm, 5 cm and 8 cm"
+          ],
+          "correct": "D",
+          "explanation": "A triangle with exactly two equal sides has one line of symmetry, through the corner between the equal sides. A triangle with all sides equal has 3, and one with no equal sides has none."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Angles of Symmetry"
+          ],
+          "text": "What is the smallest angle of rotational symmetry of a regular hexagon?",
+          "options": [
+            "30°",
+            "90°",
+            "60°",
+            "120°"
+          ],
+          "correct": "C",
+          "explanation": "A regular hexagon looks the same after each one-sixth of a full turn. 360° ÷ 6 = 60°. It also looks the same at 120°, but that is not the smallest angle."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Multiple Lines of Symmetry",
+            "Angles of Symmetry"
+          ],
+          "text": "A regular octagon has 8 equal sides and 8 equal angles. How many lines of symmetry does it have, and what is its smallest angle of symmetry?",
+          "options": [
+            "8 lines, 45°",
+            "4 lines, 90°",
+            "8 lines, 90°",
+            "16 lines, 45°"
+          ],
+          "correct": "A",
+          "explanation": "A regular polygon with n sides has n lines of symmetry and a smallest angle of symmetry of 360° ÷ n. For 8 sides: 8 lines and 360° ÷ 8 = 45°."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "The Other Side of Zero",
+      "topics": [
+        "Integers in Daily Life",
+        "Integers on the Number Line",
+        "Comparing Integers",
+        "The Token Model",
+        "Adding and Subtracting Integers"
+      ],
+      "questions": [
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Integers in Daily Life"
+          ],
+          "text": "In a building, the ground floor is numbered 0, floors above it are positive and floors below it are negative. What is the number of the floor that is 2 floors below the ground floor?",
+          "options": [
+            "2",
+            "-1",
+            "-3",
+            "-2"
+          ],
+          "correct": "D",
+          "explanation": "Floors below the ground floor get negative numbers. Going 2 floors down from 0 reaches floor -2."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Comparing Integers"
+          ],
+          "text": "Which of these integers is the greatest?",
+          "options": [
+            "-5",
+            "-8",
+            "-1",
+            "-3"
+          ],
+          "correct": "C",
+          "explanation": "On the number line, numbers get greater as you move right. -1 is the closest to 0, so it is furthest to the right and is the greatest."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "Adding and Subtracting Integers"
+          ],
+          "text": "What is -3 + 5?",
+          "options": [
+            "-8",
+            "2",
+            "8",
+            "-2"
+          ],
+          "correct": "B",
+          "explanation": "Start at -3 on the number line and move 5 steps to the right: -2, -1, 0, 1, 2. The answer is 2."
+        },
+        {
+          "difficulty": "easy",
+          "topics": [
+            "The Token Model"
+          ],
+          "text": "In the token model, what is the value of one positive token and one negative token taken together?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "-2"
+          ],
+          "correct": "A",
+          "explanation": "A positive token (+1) and a negative token (-1) cancel each other. Together they make a zero pair with value 0."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Adding and Subtracting Integers"
+          ],
+          "text": "What is -4 + (-6)?",
+          "options": [
+            "10",
+            "-2",
+            "2",
+            "-10"
+          ],
+          "correct": "D",
+          "explanation": "Adding two negative numbers moves further left on the number line. 4 negative tokens and 6 negative tokens make 10 negative tokens, so the answer is -10."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Adding and Subtracting Integers"
+          ],
+          "text": "What is 3 - 8?",
+          "options": [
+            "5",
+            "-11",
+            "-5",
+            "11"
+          ],
+          "correct": "C",
+          "explanation": "Start at 3 and move 8 steps to the left: 3 steps reach 0 and 5 more steps reach -5."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Adding and Subtracting Integers",
+            "The Token Model"
+          ],
+          "text": "What is -2 - (-7)?",
+          "options": [
+            "5",
+            "-9",
+            "-5",
+            "9"
+          ],
+          "correct": "A",
+          "explanation": "Subtracting a negative number is the same as adding the positive number: -2 - (-7) = -2 + 7 = 5."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Integers in Daily Life"
+          ],
+          "text": "The temperature in a hill town was 4°C in the afternoon and fell by 9 degrees at night. What was the temperature at night?",
+          "options": [
+            "5°C",
+            "-13°C",
+            "-5°C",
+            "13°C"
+          ],
+          "correct": "C",
+          "explanation": "A fall in temperature means subtracting: 4 - 9 = -5. So the night temperature was -5°C, which is 5 degrees below zero."
+        },
+        {
+          "difficulty": "medium",
+          "topics": [
+            "Integers on the Number Line"
+          ],
+          "text": "On a number line, which integer is 3 steps to the left of -2?",
+          "options": [
+            "1",
+            "-1",
+            "5",
+            "-5"
+          ],
+          "correct": "D",
+          "explanation": "Moving left on the number line makes numbers smaller. Three steps left from -2 go to -3, -4 and then -5."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Integers in Daily Life",
+            "Adding and Subtracting Integers"
+          ],
+          "text": "A bank account has a balance of ₹200. Arjun takes out ₹500 and then puts in ₹150. What is the balance now, written as an integer number of rupees?",
+          "options": [
+            "-150",
+            "150",
+            "-450",
+            "850"
+          ],
+          "correct": "A",
+          "explanation": "Taking money out is subtracting and putting it in is adding: 200 - 500 + 150 = -150. A negative balance means the account owes ₹150."
+        },
+        {
+          "difficulty": "hard",
+          "topics": [
+            "Integers in Daily Life",
+            "Adding and Subtracting Integers"
+          ],
+          "text": "A submarine is at -120 m, which means 120 m below sea level. A bird is flying 45 m above sea level, directly above it. What is the vertical distance between them?",
+          "options": [
+            "75 m",
+            "-75 m",
+            "120 m",
+            "165 m"
+          ],
+          "correct": "D",
+          "explanation": "The distance is 45 - (-120) = 45 + 120 = 165 m: 120 m from the submarine up to sea level and 45 m more up to the bird."
+        }
+      ]
+    }
+  ]
+}

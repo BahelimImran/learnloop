@@ -36,13 +36,23 @@ def get_current_user(
 
 
 def require_roles(*roles: RoleEnum):
-    """Use case 6: Role-based access control (RBAC)."""
+    """Use case 6: Role-based access control (RBAC).
+
+    Use case 6 (S-012, ADR-006): a route that allows `teacher` means an *approved* teacher.
+    A pending teacher gets 403 before the handler reads any row. Routes that must accept
+    pending teachers too use get_current_user and check the role themselves.
+    """
 
     def checker(current_user: User = Depends(get_current_user)) -> User:
         if current_user.role not in roles:
             raise HTTPException(
                 status_code=status.HTTP_403_FORBIDDEN,
                 detail=f"Requires one of roles: {', '.join(r.value for r in roles)}",
+            )
+        if RoleEnum.teacher in roles and current_user.pending_approval:
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail="Teacher account awaiting approval",
             )
         return current_user
 

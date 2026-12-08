@@ -75,4 +75,21 @@ api.interceptors.response.use(
   }
 );
 
+// Shared error helper: turns an API error into readable text for an alert.
+// FastAPI sends `detail` as a string, or (422 validation) as a list of {msg, loc, ...}.
+export function getErrorMessage(err, fallback = "Something went wrong. Please try again.") {
+  const detail = err?.response?.data?.detail;
+  if (typeof detail === "string" && detail.trim()) return detail;
+  if (Array.isArray(detail)) {
+    const messages = detail
+      .map((d) => (typeof d === "string" ? d : d?.msg))
+      .filter((m) => typeof m === "string" && m.trim())
+      // Pydantic prefixes custom validator messages with "Value error, ".
+      .map((m) => m.replace(/^Value error,\s*/, ""));
+    const unique = [...new Set(messages)];
+    if (unique.length > 0) return unique.join(", ");
+  }
+  return fallback;
+}
+
 export default api;
