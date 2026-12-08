@@ -78,6 +78,12 @@ def build_mcq_body(option_texts: Sequence[str], correct_key: str) -> McqBody:
     return McqBody.model_validate({"options": options, "correct": correct_key})
 
 
+# Use case 15/17/21/24: the options of an MCQ body as API schemas (no answer key).
+# Shared by the teacher views, the student attempt view and the result sheet.
+def option_outs(body: McqBody) -> list[schemas.OptionOut]:
+    return [schemas.OptionOut(key=o.key, text=o.text) for o in body.options]
+
+
 def _unprocessable(message: str) -> HTTPException:
     return HTTPException(status_code=status.HTTP_422_UNPROCESSABLE_ENTITY, detail=message)
 
@@ -232,7 +238,7 @@ def to_question_out(
         topics=[schemas.TopicOut(id=t.id, name=t.name) for t in question.topics],
         difficulty=question.difficulty,
         text=question.text,
-        options=[schemas.OptionOut(key=o.key, text=o.text) for o in body.options],
+        options=option_outs(body),
         correct_key=body.correct,
         explanation=question.explanation,
         source="mine" if is_mine else "bank",

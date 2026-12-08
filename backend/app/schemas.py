@@ -206,9 +206,12 @@ class SyllabusOut(BaseModel):
     subjects: list[SubjectOut]
 
 
+OptionKey = Literal["A", "B", "C", "D"]
+
+
 # Use case 21: one MCQ option as shown to a teacher (shared by later test/result schemas)
 class OptionOut(BaseModel):
-    key: Literal["A", "B", "C", "D"]
+    key: OptionKey
     text: str
 
 
@@ -382,8 +385,11 @@ class AssignTestRequest(BaseModel):
         return ids
 
 
+# Use case 18: SUBMIT TEST - test_question id -> chosen option (None = blank).
+# Missing questions are blank too, so {} is a valid all-blank submission. A malformed id
+# or an option outside A-D is a 422 here; ids not in this test are a 422 in the service.
 class SubmitTestRequest(BaseModel):
-    answers: dict
+    answers: dict[uuid.UUID, Optional[OptionKey]] = Field(max_length=TEST_MAX_QUESTIONS)
 
 
 class AssignmentOut(BaseModel):
@@ -405,14 +411,66 @@ class AssignResultOut(BaseModel):
     already_assigned: list[str]
 
 
+# Use case 17: ATTEMPT TEST / Use case 24: VIEW MY RESULT - one row of the student's
+# dashboard. score/total are None until submitted.
 class StudentTestOut(BaseModel):
     assignment_id: str
     test_id: str
     title: str
+    subject_name: str
+    question_count: int
     status: SubmissionStatus
+    score: Optional[int] = None
+    total: Optional[int] = None
+    assigned_at: datetime
+    submitted_at: Optional[datetime] = None
 
-    class Config:
-        from_attributes = True
+
+# Use case 17: ATTEMPT TEST - one question as the student sees it before submitting.
+# Deliberately has NO correct_key / explanation / body field (S-005 rule 1), so the
+# server can't leak the answer even by accident.
+class AttemptQuestionOut(BaseModel):
+    id: str  # test_question id (the key to use in SubmitTestRequest.answers)
+    position: int
+    text: str
+    options: list[OptionOut]
+
+
+# Use case 17: ATTEMPT TEST - GET /test/student/tests/{assignment_id}
+class AttemptOut(BaseModel):
+    assignment_id: str
+    test_id: str
+    title: str
+    subject_name: str
+    chapters: list[str]  # distinct, snapshot order
+    question_count: int
+    status: SubmissionStatus
+    questions: list[AttemptQuestionOut]
+
+
+# Use case 24: VIEW MY RESULT - one question after submitting (answer + explanation shown)
+class ResultQuestionOut(BaseModel):
+    id: str
+    position: int
+    text: str
+    options: list[OptionOut]
+    chosen_key: Optional[OptionKey] = None  # None = left blank
+    correct_key: OptionKey
+    is_correct: bool
+    explanation: str
+
+
+# Use case 18: SUBMIT TEST (response) / Use case 24: VIEW MY RESULT
+class ResultOut(BaseModel):
+    assignment_id: str
+    test_id: str
+    title: str
+    subject_name: str
+    score: int
+    total: int
+    percent: int  # 100 * score / total, rounded half up
+    submitted_at: datetime
+    questions: list[ResultQuestionOut]
 
 
 class ProgressRow(BaseModel):

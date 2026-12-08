@@ -907,6 +907,97 @@ fieldset.field {
   max-width: 640px;
 }
 
+/* ---------- Use case 17/18/24: attempt a test, result sheet, student tests table ---------- */
+.table-scroll {
+  overflow-x: auto;
+}
+
+.question-fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.question-fieldset legend {
+  padding: 0;
+  margin-bottom: 12px;
+  font-weight: 600;
+  white-space: pre-wrap;
+}
+
+label.option-row {
+  cursor: pointer;
+}
+
+.option-row input[type="radio"] {
+  margin: 3px 0 0;
+  flex-shrink: 0;
+  accent-color: var(--pine);
+}
+
+.option-row:focus-within {
+  outline: 2px solid var(--pine);
+  outline-offset: 2px;
+}
+
+.option-selected {
+  border-color: var(--pine);
+  background: var(--sage-tint);
+}
+
+.option-marks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+}
+
+.submit-bar {
+  position: sticky;
+  bottom: 16px;
+}
+
+.submit-btn {
+  width: auto;
+}
+
+.score-figure {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--pine);
+  margin: 0 0 4px;
+}
+
+.result-question-text {
+  font-weight: 600;
+  margin: 0 0 12px;
+  white-space: pre-wrap;
+}
+
+.status-right {
+  background: #e2f0e6;
+  color: #1f6b46;
+}
+
+.status-wrong {
+  background: #fbe9e6;
+  color: #a5352a;
+}
+
+.status-blank {
+  background: var(--sage-tint);
+  color: var(--ink-soft);
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

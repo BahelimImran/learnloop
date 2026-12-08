@@ -1,23 +1,18 @@
 import uuid
 from typing import Optional
 
-from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
+from fastapi import APIRouter, Depends, Request, Response, status
 from sqlalchemy.orm import Session
 
 from ..database import get_db
 from .. import models, schemas
 from ..deps import require_roles, log_action
 from ..models import RoleEnum
-from ..services import test_builder
+from ..services import attempt, test_builder
 
 router = APIRouter(prefix="/test", tags=["tests"])
 
-# D-001 slice 0: the question-bank data model removed test_assignments.answers.
-# Attempt / submit are rebuilt in S-005; until then they answer 503 instead of
-# touching removed columns.
-UPGRADING_DETAIL = "Test creation/attempts are being upgraded"
-
-# Static paths (/create, /class/..., /assign, /student/..., /results) are declared
+# Static paths (/create, /class/..., /assign, /student/..., /submit/..., /results) are declared
 # before /{test_id} at the end of this file, so they aren't swallowed by it.
 
 
@@ -75,43 +70,38 @@ def assign_test(
 
 
 # ---------------------------------------------------------------------------
-# Use case 17: ATTEMPT TEST (Student) - list assigned tests
+# Use case 17: ATTEMPT TEST (Student) - list own assigned tests, newest first.
+# Use case 24: VIEW MY RESULT - the dashboard shows score/total for completed ones.
 # ---------------------------------------------------------------------------
 @router.get("/student/tests", response_model=list[schemas.StudentTestOut])
 def list_student_tests(
     db: Session = Depends(get_db),
     current_user: models.User = Depends(require_roles(RoleEnum.student)),
 ):
-    rows = (
-        db.query(models.TestAssignment, models.Test)
-        .join(models.Test, models.Test.id == models.TestAssignment.test_id)
-        .filter(models.TestAssignment.student_id == current_user.id)
-        .all()
-    )
-    return [
-        schemas.StudentTestOut(
-            assignment_id=a.id, test_id=t.id, title=t.title, status=a.status
-        )
-        for a, t in rows
-    ]
+    return attempt.list_student_tests(db, current_user)
 
 
-# Use case 17: ATTEMPT TEST (Student) - open one assignment
-@router.get("/student/tests/{assignment_id}")
+# Use case 17: ATTEMPT TEST (Student) - open one own assignment, without answer keys or
+# explanations (S-005 rule 1). assigned -> in_progress; completed -> 409.
+@router.get("/student/tests/{assignment_id}", response_model=schemas.AttemptOut)
 def get_test_for_attempt(
     assignment_id: uuid.UUID,
+    request: Request,
     db: Session = Depends(get_db),
     current_user: models.User = Depends(require_roles(RoleEnum.student)),
 ):
-    # TODO S-005: AttemptOut from the test_questions snapshot (no answer keys), 409 when
-    # completed, assigned -> in_progress. Use services.ownership.get_own_assignment.
-    raise HTTPException(status_code=503, detail=UPGRADING_DETAIL)
+    out, started = attempt.open_attempt(db, current_user, assignment_id)
+    if started:
+        # log_action commits the assigned -> in_progress change with its audit row.
+        log_action(db, request, "TEST_STARTED", current_user.email, f"assignment={out.assignment_id}")
+    return out
 
 
 # ---------------------------------------------------------------------------
-# Use case 18: SUBMIT TEST (Student)
+# Use case 18: SUBMIT TEST (Student) - scored on the server, one answer row per question,
+# row lock against double submits; already submitted -> 409. Returns the result sheet.
 # ---------------------------------------------------------------------------
-@router.post("/submit/{assignment_id}", response_model=schemas.AssignmentOut)
+@router.post("/submit/{assignment_id}", response_model=schemas.ResultOut)
 def submit_test(
     assignment_id: uuid.UUID,
     payload: schemas.SubmitTestRequest,
@@ -119,9 +109,25 @@ def submit_test(
     db: Session = Depends(get_db),
     current_user: models.User = Depends(require_roles(RoleEnum.student)),
 ):
-    # TODO S-005: score on the server, one assignment_answers row per question, row lock,
-    # 409 when already submitted. Use services.ownership.get_own_assignment.
-    raise HTTPException(status_code=503, detail=UPGRADING_DETAIL)
+    out = attempt.submit(db, current_user, assignment_id, payload)
+    # log_action commits: answer rows, score, status and the audit row are saved together.
+    log_action(
+        db, request, "TEST_SUBMITTED", current_user.email,
+        f"assignment={out.assignment_id} score={out.score}/{out.total}",
+    )
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Use case 24: VIEW MY RESULT (Student) - own submitted assignment only; else 409.
+# ---------------------------------------------------------------------------
+@router.get("/student/results/{assignment_id}", response_model=schemas.ResultOut)
+def get_my_result(
+    assignment_id: uuid.UUID,
+    db: Session = Depends(get_db),
+    current_user: models.User = Depends(require_roles(RoleEnum.student)),
+):
+    return attempt.get_result(db, current_user, assignment_id)
 
 
 # ---------------------------------------------------------------------------

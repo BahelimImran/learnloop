@@ -34,9 +34,13 @@ class AsciiJSONResponse(JSONResponse):
         return json.dumps(content, ensure_ascii=True, allow_nan=False, separators=(",", ":")).encode("ascii")
 
 
+# KNOWN_ISSUES #37: never send the submitted value back. A model-level validator puts the
+# whole request body in "input", which can include a password. Each error keeps type, loc,
+# msg (and ctx), which is all the frontend reads.
 @app.exception_handler(RequestValidationError)
 async def validation_error_handler(request: Request, exc: RequestValidationError):
-    return AsciiJSONResponse(status_code=422, content={"detail": jsonable_encoder(exc.errors())})
+    errors = [{k: v for k, v in err.items() if k != "input"} for err in exc.errors()]
+    return AsciiJSONResponse(status_code=422, content={"detail": jsonable_encoder(errors)})
 
 app.add_middleware(
     CORSMiddleware,

@@ -20,7 +20,7 @@ from sqlalchemy.orm import Session, joinedload, selectinload
 
 from .. import models, schemas
 from .ownership import get_owned_class, get_owned_test
-from .question_bank import McqBody, visible_questions
+from .question_bank import McqBody, option_outs, visible_questions
 
 
 def _unprocessable(message: str) -> HTTPException:
@@ -131,7 +131,7 @@ def _question_out(tq: models.TestQuestion) -> schemas.TestQuestionOut:
         id=str(tq.id),
         position=tq.position,
         text=tq.text,
-        options=[schemas.OptionOut(key=o.key, text=o.text) for o in body.options],
+        options=option_outs(body),
         correct_key=body.correct,
         explanation=tq.explanation,
         difficulty=tq.difficulty,

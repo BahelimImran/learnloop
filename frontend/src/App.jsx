@@ -11,6 +11,7 @@ import VerifyEmail from "./pages/VerifyEmail";
 import Dashboard from "./pages/Dashboard";
 import ClassDetail from "./pages/ClassDetail";
 import AttemptTest from "./pages/AttemptTest";
+import MyResult from "./pages/MyResult";
 import AdminPanel from "./pages/AdminPanel";
 import QuestionBank from "./pages/QuestionBank";
 import CreateTest from "./pages/CreateTest";
@@ -89,6 +90,16 @@ export default function App() {
             element={
               <ProtectedRoute allowedRoles={["student"]}>
                 <Shell><AttemptTest /></Shell>
+              </ProtectedRoute>
+            }
+          />
+
+          {/* Use case 24: View my result */}
+          <Route
+            path="/student/result/:assignmentId"
+            element={
+              <ProtectedRoute allowedRoles={["student"]}>
+                <Shell><MyResult /></Shell>
               </ProtectedRoute>
             }
           />

@@ -1,10 +1,10 @@
 // Use case 14: JOIN CLASS (Student) - class cards show the grade (Use case 13)
+// Use case 17: ATTEMPT TEST / Use case 24: View my result - assigned tests table with score
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import api, { getErrorMessage } from "../api";
 
 export default function StudentDashboard() {
-  const navigate = useNavigate();
   const [classes, setClasses] = useState([]);
   const [tests, setTests] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -82,34 +82,51 @@ export default function StudentDashboard() {
         </div>
       )}
 
+      {/* Use case 17: ATTEMPT TEST / Use case 24: View my result - assigned tests with score */}
       {!loading && tests.length > 0 && (
-        <div className="card" style={{ marginBottom: 28 }}>
+        <div className="card table-scroll" style={{ marginBottom: 28 }}>
           <table className="data-table">
             <thead>
               <tr>
-                <th>Test</th>
-                <th>Status</th>
-                <th></th>
+                <th scope="col">Test</th>
+                <th scope="col">Subject</th>
+                <th scope="col">Questions</th>
+                <th scope="col">Status</th>
+                <th scope="col">Score</th>
+                <th scope="col">
+                  <span className="visually-hidden">Actions</span>
+                </th>
               </tr>
             </thead>
             <tbody>
-              {tests.map((t) => (
-                <tr key={t.assignment_id}>
-                  <td>{t.title}</td>
-                  <td>
-                    <span className={`status-badge status-${t.status}`}>{t.status.replace("_", " ")}</span>
-                  </td>
-                  <td>
-                    <button
-                      className="btn btn-ghost"
-                      disabled={t.status === "completed"}
-                      onClick={() => navigate(`/student/attempt/${t.assignment_id}`)}
-                    >
-                      {t.status === "completed" ? "Submitted" : "Attempt"}
-                    </button>
-                  </td>
-                </tr>
-              ))}
+              {tests.map((t) => {
+                const completed = t.status === "completed";
+                const hasScore = completed && t.score != null && t.total != null;
+                return (
+                  <tr key={t.assignment_id}>
+                    <td>{t.title}</td>
+                    <td>{t.subject_name || "—"}</td>
+                    <td>{t.question_count ?? "—"}</td>
+                    <td>
+                      <span className={`status-badge status-${t.status}`}>{t.status.replace("_", " ")}</span>
+                    </td>
+                    <td>{hasScore ? `${t.score}/${t.total}` : "—"}</td>
+                    <td>
+                      <div className="row-actions">
+                        {completed ? (
+                          <Link to={`/student/result/${t.assignment_id}`} className="btn btn-ghost">
+                            View result
+                          </Link>
+                        ) : (
+                          <Link to={`/student/attempt/${t.assignment_id}`} className="btn btn-primary">
+                            {t.status === "in_progress" ? "Continue" : "Start"}
+                          </Link>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>

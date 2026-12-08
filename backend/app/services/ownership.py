@@ -58,20 +58,21 @@ def get_owned_test(
     return test
 
 
-# Use case 17/18: student owns the assignment
+# Use case 17/18/24: student owns the assignment.
+# for_update=True locks the test_assignments row (SELECT ... FOR UPDATE) until commit, so
+# two submits of the same assignment run one after the other (S-005, ADR-003).
 def get_own_assignment(
-    db: Session, assignment_id: IdLike, student: models.User
+    db: Session, assignment_id: IdLike, student: models.User, for_update: bool = False
 ) -> models.TestAssignment:
     detail = "Assignment not found"
     aid = _normalise_id(assignment_id, detail)
-    assignment = (
-        db.query(models.TestAssignment)
-        .filter(
-            models.TestAssignment.id == aid,
-            models.TestAssignment.student_id == student.id,
-        )
-        .first()
+    query = db.query(models.TestAssignment).filter(
+        models.TestAssignment.id == aid,
+        models.TestAssignment.student_id == student.id,
     )
+    if for_update:
+        query = query.with_for_update().populate_existing()
+    assignment = query.first()
     if assignment is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=detail)
     return assignment

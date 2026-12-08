@@ -578,9 +578,13 @@ export default function CreateTest() {
                 onBlur={() => setTitleTouched(true)}
                 placeholder="e.g. Fractions - weekly check"
                 aria-invalid={titleTouched && !!titleProblem}
-                aria-describedby="testTitleHint"
+                aria-describedby="testTitlePrivacyHint testTitleHint"
                 autoFocus
               />
+              {/* Use case 15: CREATE TEST - students see the title (KNOWN_ISSUES #29) */}
+              <p id="testTitlePrivacyHint" className="field-hint">
+                Students see this title. Don't include names or marks.
+              </p>
             </div>
             <p id="testTitleHint" className="field-hint" style={{ marginTop: 0 }}>
               {titleTouched && titleProblem ? (
