@@ -1,10 +1,17 @@
 // Use case 15: CREATE TEST - read-only view of one saved test (its own copy of the questions)
-// S-006 adds the students and scores to this page.
+// Use case 19: TRACK PROGRESS - each assigned student's status, score and submitted date
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import api, { getErrorMessage } from "../api";
 import QuestionCard from "../components/QuestionCard";
 import { formatDate } from "../utils/format";
+
+// Use case 19: TRACK PROGRESS - readable status labels (text, not colour alone)
+const STATUS_LABELS = {
+  assigned: "Assigned",
+  in_progress: "In progress",
+  completed: "Submitted",
+};
 
 export default function TestDetail() {
   const { testId } = useParams();
@@ -15,6 +22,13 @@ export default function TestDetail() {
   const [notFound, setNotFound] = useState(false);
   const [loadError, setLoadError] = useState("");
   const [reloadKey, setReloadKey] = useState(0);
+
+  // Use case 19: TRACK PROGRESS - the students part loads on its own so a failure there
+  // still leaves the questions visible.
+  const [results, setResults] = useState(null); // TestResultsOut
+  const [resultsLoading, setResultsLoading] = useState(true);
+  const [resultsError, setResultsError] = useState("");
+  const [resultsKey, setResultsKey] = useState(0);
 
   const [deleting, setDeleting] = useState(false);
   const [deleteError, setDeleteError] = useState("");
@@ -45,6 +59,31 @@ export default function TestDetail() {
       ignore = true;
     };
   }, [testId, reloadKey]);
+
+  // Use case 19: TRACK PROGRESS - GET /test/{id}/results, next to GET /test/{id}.
+  // Runs again on the page reload and on the section's own "Try again".
+  useEffect(() => {
+    let ignore = false;
+    setResultsLoading(true);
+    setResultsError("");
+    api
+      .get(`/test/${testId}/results`)
+      .then((res) => {
+        if (!ignore) setResults(res.data);
+      })
+      .catch((err) => {
+        if (ignore) return;
+        setResults(null);
+        // A 404/422 here also makes GET /test/{id} fail, and the "Test not found" page wins.
+        setResultsError(getErrorMessage(err, "Couldn't load the students for this test."));
+      })
+      .finally(() => {
+        if (!ignore) setResultsLoading(false);
+      });
+    return () => {
+      ignore = true;
+    };
+  }, [testId, reloadKey, resultsKey]);
 
   // Use case 15: DELETE /test/{id}, only while unlocked (409 once assigned)
   async function handleDelete() {
@@ -143,22 +182,134 @@ export default function TestDetail() {
         </div>
       )}
 
-      <p className="text-muted" style={{ marginTop: 0 }}>
-        Assigned {test.assigned_count ?? 0} · Attempted {test.attempted_count ?? 0}. These are the questions as they
-        were when the test was created; later edits in the question bank don't change them.
-      </p>
+      {/* Use case 19: TRACK PROGRESS - students first: teachers mostly come here for results */}
+      <StudentsSection
+        summary={results?.test || test}
+        students={results?.students}
+        loading={resultsLoading}
+        error={resultsError}
+        classId={test.class_id}
+        onRetry={() => setResultsKey((k) => k + 1)}
+      />
 
-      {questions.length === 0 ? (
-        <div className="empty-state card">
-          <p>This test has no questions.</p>
-        </div>
-      ) : (
-        <div className="grid">
-          {questions.map((q, i) => (
-            <QuestionCard key={q.id} question={q} showAnswer number={i + 1} />
-          ))}
-        </div>
-      )}
+      <section className="mt-24" aria-labelledby="test-questions-heading">
+        <h2 id="test-questions-heading" className="section-title">
+          Questions and answers
+        </h2>
+        <p className="text-muted" style={{ marginTop: 0 }}>
+          These are the questions as they were when the test was created; later edits in the question bank don't
+          change them.
+        </p>
+
+        {questions.length === 0 ? (
+          <div className="empty-state card">
+            <p>This test has no questions.</p>
+          </div>
+        ) : (
+          <div className="grid">
+            {questions.map((q, i) => (
+              <QuestionCard key={q.id} question={q} showAnswer number={i + 1} />
+            ))}
+          </div>
+        )}
+      </section>
     </div>
+  );
+}
+
+// Use case 19: TRACK PROGRESS - summary line plus one row per assigned student
+function StudentsSection({ summary, students, loading, error, classId, onRetry }) {
+  const total = summary.total ?? summary.question_count;
+  // Rule 3: the average counts submitted attempts only, "—" when nobody has submitted.
+  const average = summary.average_score == null ? "—" : `${summary.average_score}/${total}`;
+  const rows = students || [];
+
+  let body;
+  if (loading) {
+    body = <div className="center-loading">Loading students...</div>;
+  } else if (error) {
+    body = (
+      <div className="alert alert-error" role="alert">
+        {error}{" "}
+        <button type="button" className="btn btn-ghost" onClick={onRetry}>
+          Try again
+        </button>
+      </div>
+    );
+  } else if (rows.length === 0) {
+    body = (
+      <div className="empty-state card">
+        <p>Not assigned to any students yet.</p>
+        <Link to={`/teacher/class/${classId}`} state={{ tab: "tests" }} className="btn btn-ghost">
+          Assign it from the class page
+        </Link>
+      </div>
+    );
+  } else {
+    body = (
+      <div className="card table-scroll">
+        <table className="data-table">
+          <caption className="visually-hidden">Assigned students and their results</caption>
+          <thead>
+            <tr>
+              <th scope="col">Student</th>
+              <th scope="col">Status</th>
+              <th scope="col">Score</th>
+              <th scope="col">Submitted</th>
+              <th scope="col">
+                <span className="visually-hidden">Actions</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => {
+              const completed = r.status === "completed";
+              const hasScore = completed && r.score != null && r.total != null;
+              return (
+                <tr key={r.assignment_id}>
+                  <td>{r.student_email}</td>
+                  <td>
+                    <span className={`status-badge status-label status-${r.status}`}>
+                      {STATUS_LABELS[r.status] || r.status}
+                    </span>
+                  </td>
+                  <td>{hasScore ? `${r.score}/${r.total}` : "—"}</td>
+                  <td>{(completed && formatDate(r.submitted_at)) || "—"}</td>
+                  <td>
+                    {completed && (
+                      <div className="row-actions">
+                        <Link
+                          to={`/teacher/assignment/${r.assignment_id}`}
+                          className="btn btn-ghost btn-small"
+                          aria-label={`View answers for ${r.student_email}`}
+                        >
+                          View answers
+                        </Link>
+                      </div>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    );
+  }
+
+  return (
+    <section aria-labelledby="test-students-heading">
+      <h2 id="test-students-heading" className="section-title">
+        Students
+      </h2>
+      {/* The counts come from the summary, so they still show if only the list failed. */}
+      {!loading && (error || rows.length > 0) && (
+        <p className="text-muted" style={{ marginTop: 0 }}>
+          Assigned {summary.assigned_count ?? 0} · In progress {summary.in_progress_count ?? 0} · Attempted{" "}
+          {summary.attempted_count ?? 0} · Average {average}
+        </p>
+      )}
+      {body}
+    </section>
   );
 }

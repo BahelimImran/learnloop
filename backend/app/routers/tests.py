@@ -1,5 +1,4 @@
 import uuid
-from typing import Optional
 
 from fastapi import APIRouter, Depends, Request, Response, status
 from sqlalchemy.orm import Session
@@ -12,8 +11,9 @@ from ..services import attempt, test_builder
 
 router = APIRouter(prefix="/test", tags=["tests"])
 
-# Static paths (/create, /class/..., /assign, /student/..., /submit/..., /results) are declared
-# before /{test_id} at the end of this file, so they aren't swallowed by it.
+# Static paths (/create, /class/..., /assign, /student/..., /submit/..., /assignments/.../sheet)
+# and /{test_id}/results are declared before /{test_id} (GET/DELETE) at the end of this file,
+# so they aren't swallowed by it.
 
 
 # ---------------------------------------------------------------------------
@@ -131,35 +131,27 @@ def get_my_result(
 
 
 # ---------------------------------------------------------------------------
-# Use case 19: TRACK PROGRESS (Teacher)
+# Use case 19: TRACK PROGRESS (Teacher) - one student's submitted answer sheet.
+# Not the owner of the assignment's class -> 404 (checked first); not submitted -> 409.
 # ---------------------------------------------------------------------------
-@router.get("/results", response_model=list[schemas.ProgressRow])
-def track_progress(
-    class_id: Optional[uuid.UUID] = None,
-    test_id: Optional[uuid.UUID] = None,
+@router.get("/assignments/{assignment_id}/sheet", response_model=schemas.TeacherSheetOut)
+def get_student_sheet(
+    assignment_id: uuid.UUID,
     db: Session = Depends(get_db),
     current_user: models.User = Depends(require_roles(RoleEnum.teacher)),
 ):
-    query = (
-        db.query(models.TestAssignment, models.Test, models.User)
-        .join(models.Test, models.Test.id == models.TestAssignment.test_id)
-        .join(models.User, models.User.id == models.TestAssignment.student_id)
-        .join(models.ClassRoom, models.ClassRoom.id == models.Test.class_id)
-        .filter(models.ClassRoom.teacher_id == current_user.id)
-    )
-    if class_id:
-        query = query.filter(models.Test.class_id == str(class_id))
-    if test_id:
-        query = query.filter(models.Test.id == str(test_id))
+    return attempt.get_teacher_sheet(db, current_user, assignment_id)
 
-    rows = query.all()
-    return [
-        schemas.ProgressRow(
-            student_email=u.email, test_title=t.title, status=a.status,
-            score=a.score, total=a.total,
-        )
-        for a, t, u in rows
-    ]
+
+# Use case 19: TRACK PROGRESS (Teacher) - one test's summary + every assigned student's
+# status, score and submitted time (owner only, else 404).
+@router.get("/{test_id}/results", response_model=schemas.TestResultsOut)
+def get_test_results(
+    test_id: uuid.UUID,
+    db: Session = Depends(get_db),
+    current_user: models.User = Depends(require_roles(RoleEnum.teacher)),
+):
+    return test_builder.get_test_results(db, test_id, current_user)
 
 
 # ---------------------------------------------------------------------------

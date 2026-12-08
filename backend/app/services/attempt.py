@@ -1,4 +1,5 @@
-"""Student attempt, submit and result (D-001, S-005).
+"""Student attempt, submit and result (D-001, S-005), and the teacher's read-only view of
+a submitted sheet (S-006).
 
 - The attempt view is built field by field from the test_questions snapshot. It never
   includes the answer key or the explanation (S-005 rule 1): AttemptQuestionOut has no
@@ -16,7 +17,7 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from .. import models, schemas
-from .ownership import get_own_assignment
+from .ownership import get_own_assignment, get_teacher_assignment
 from .question_bank import McqBody, option_outs
 from .scoring import score_submission
 
@@ -226,6 +227,12 @@ def submit(
 # ---------------------------------------------------------------------------
 def get_result(db: Session, student: models.User, assignment_id: uuid.UUID) -> schemas.ResultOut:
     assignment = get_own_assignment(db, assignment_id, student)
+    return load_result(db, assignment)
+
+
+# Use case 19/24: the stored result sheet of an assignment whose ownership the caller has
+# already checked. Not completed -> 409. Shared by the student result and the teacher sheet.
+def load_result(db: Session, assignment: models.TestAssignment) -> schemas.ResultOut:
     if assignment.status != Status.completed:
         raise _conflict("Not submitted yet")
     test, subject_name = _test_and_subject(db, assignment.test_id)
@@ -239,3 +246,19 @@ def get_result(db: Session, student: models.User, assignment_id: uuid.UUID) -> s
         ).filter(models.AssignmentAnswer.assignment_id == assignment.id)
     }
     return _result_out(assignment, test, subject_name, questions, answers)
+
+
+# ---------------------------------------------------------------------------
+# Use case 19: TRACK PROGRESS - GET /test/assignments/{assignment_id}/sheet
+# Teacher owns the assignment's class (404 first) -> not completed is 409 -> the same
+# sheet the student sees, plus the student's email.
+# ---------------------------------------------------------------------------
+def get_teacher_sheet(
+    db: Session, teacher: models.User, assignment_id: uuid.UUID
+) -> schemas.TeacherSheetOut:
+    assignment = get_teacher_assignment(db, assignment_id, teacher)
+    result = load_result(db, assignment)
+    student_email = (
+        db.query(models.User.email).filter(models.User.id == assignment.student_id).scalar()
+    )
+    return schemas.TeacherSheetOut(**result.model_dump(), student_email=student_email)

@@ -377,5 +377,10 @@ def test_roles_and_malformed_ids(client, teacher, student, admin, make_class, sy
 
 
 def test_static_paths_not_swallowed_by_test_id(client, teacher, student):
-    assert client.get("/test/results", headers=teacher.headers).status_code == 200
+    # S-006: the old flat GET /test/results is gone; the per-test results and the sheet
+    # reach their own handlers (their 404 detail, not the router's generic "Not Found").
+    resp = client.get(f"/test/{uuid.uuid4()}/results", headers=teacher.headers)
+    assert resp.status_code == 404 and resp.json()["detail"] == "Test not found"
+    resp = client.get(f"/test/assignments/{uuid.uuid4()}/sheet", headers=teacher.headers)
+    assert resp.status_code == 404 and resp.json()["detail"] == "Assignment not found"
     assert client.get("/test/student/tests", headers=student.headers).status_code == 200

@@ -548,14 +548,14 @@ def test_teacher_sees_score_average_and_progress_after_submit(client, setup, tea
     summary = client.get(f"/test/class/{s.room.id}", headers=teacher.headers).json()[0]
     assert summary["attempted_count"] == 2
     assert summary["average_score"] == 5.0
-    rows = client.get(f"/test/results?test_id={s.test['id']}", headers=teacher.headers).json()
+    rows = client.get(f"/test/{s.test['id']}/results", headers=teacher.headers).json()["students"]
     got = {(r["student_email"], r["status"], r["score"], r["total"]) for r in rows}
     assert got == {(a.email, "completed", 7, 10), (b.email, "completed", 3, 10)}
 
 
 def test_teacher_progress_before_submit_has_no_score(client, setup, teacher):
     s = setup(n=2)
-    rows = client.get(f"/test/results?test_id={s.test['id']}", headers=teacher.headers).json()
+    rows = client.get(f"/test/{s.test['id']}/results", headers=teacher.headers).json()["students"]
     assert [(r["status"], r["score"]) for r in rows] == [("assigned", None)]
 
 

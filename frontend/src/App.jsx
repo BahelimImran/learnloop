@@ -16,6 +16,7 @@ import AdminPanel from "./pages/AdminPanel";
 import QuestionBank from "./pages/QuestionBank";
 import CreateTest from "./pages/CreateTest";
 import TestDetail from "./pages/TestDetail";
+import AnswerSheet from "./pages/AnswerSheet";
 
 function Shell({ children }) {
   return (
@@ -65,12 +66,22 @@ export default function App() {
             }
           />
 
-          {/* Use case 15: CREATE TEST - read-only test page (S-006 adds students and scores) */}
+          {/* Use case 15: CREATE TEST - read-only test page. Use case 19: TRACK PROGRESS - students and scores */}
           <Route
             path="/teacher/test/:testId"
             element={
               <ProtectedRoute allowedRoles={["teacher"]}>
                 <Shell><TestDetail /></Shell>
+              </ProtectedRoute>
+            }
+          />
+
+          {/* Use case 19: TRACK PROGRESS - one student's answer sheet (teacher view) */}
+          <Route
+            path="/teacher/assignment/:assignmentId"
+            element={
+              <ProtectedRoute allowedRoles={["teacher"]}>
+                <Shell><AnswerSheet /></Shell>
               </ProtectedRoute>
             }
           />

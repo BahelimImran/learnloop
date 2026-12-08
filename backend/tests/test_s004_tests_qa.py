@@ -805,9 +805,9 @@ def test_progress_results_show_assigned_students_for_owner_only(client, teacher,
     room, _, test = ready(client, teacher, make_class, syllabus, make_question)
     (st,) = students(make_user, join_class, room, 1)
     assign(client, teacher, test["id"], [st.id])
-    mine = client.get(f"/test/results?test_id={test['id']}", headers=teacher.headers).json()
+    mine = client.get(f"/test/{test['id']}/results", headers=teacher.headers).json()["students"]
     assert [r["student_email"] for r in mine] == [st.email]
-    assert client.get(f"/test/results?test_id={test['id']}", headers=teacher2.headers).json() == []
+    assert client.get(f"/test/{test['id']}/results", headers=teacher2.headers).status_code == 404
 
 
 # ------------------------------ KNOWN ISSUES ---------------------------------
@@ -825,10 +825,14 @@ def test_known_32(client, teacher, make_user, make_class, join_class, syllabus, 
 
 # ------------------------ route order / misc no-500 --------------------------
 def test_static_paths_are_not_captured_by_test_id_route(client, teacher):
-    for path in ("/test/create", "/test/assign", "/test/results", "/test/student/tests"):
+    results_path = f"/test/{uuid.uuid4()}/results"
+    sheet_path = f"/test/assignments/{uuid.uuid4()}/sheet"
+    for path in ("/test/create", "/test/assign", results_path, sheet_path, "/test/student/tests"):
         resp = client.get(path, headers=teacher.headers)
         assert resp.status_code != 500
-    assert client.get("/test/results", headers=teacher.headers).status_code == 200
+    # S-006 routes reach their own handlers (their 404 detail, not the generic "Not Found").
+    assert client.get(results_path, headers=teacher.headers).json()["detail"] == "Test not found"
+    assert client.get(sheet_path, headers=teacher.headers).json()["detail"] == "Assignment not found"
 
 
 def test_wrong_methods_are_405_not_500(client, teacher, make_class, syllabus, make_question):

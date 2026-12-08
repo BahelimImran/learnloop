@@ -122,7 +122,8 @@ EXPECTED_TEACHER_ROUTES = {
     ("PUT", "/questions/{question_id}"), ("DELETE", "/questions/{question_id}"),
     ("POST", "/questions/generate"),
     ("POST", "/test/create"), ("GET", "/test/class/{class_id}"), ("POST", "/test/assign"),
-    ("GET", "/test/results"), ("GET", "/test/{test_id}"), ("DELETE", "/test/{test_id}"),
+    ("GET", "/test/{test_id}/results"), ("GET", "/test/assignments/{assignment_id}/sheet"),
+    ("GET", "/test/{test_id}"), ("DELETE", "/test/{test_id}"),
 }
 
 
@@ -350,7 +351,9 @@ def test_approved_teacher_representative_routes_work(client, teacher, make_class
     created = client.post("/teacher/class", json={"name": "7A", "grade": 7}, headers=teacher.headers)
     assert created.status_code == 201
     assert client.get(f"/teacher/class/{created.json()['id']}", headers=teacher.headers).status_code == 200
-    assert client.get("/test/results", headers=teacher.headers).status_code == 200
+    # S-006: past the approval gate, the per-test results run their ownership check (404).
+    resp = client.get(f"/test/{uuid.uuid4()}/results", headers=teacher.headers)
+    assert resp.status_code == 404 and resp.json() == {"detail": "Test not found"}
     assert client.get("/syllabus/6", headers=teacher.headers).status_code == 200
 
 
@@ -804,7 +807,8 @@ def _keys(node, acc=None):
 
 
 def test_other_responses_never_contain_teacher_contact_keys(client, make_user, make_class, join_class,
-                                                            teacher, teacher2, student):
+                                                            teacher, teacher2, student,
+                                                            syllabus, make_question):
     c = make_class(teacher)
     join_class(student, c)
     with SessionLocal() as s:  # give both teachers contact details in the DB
@@ -812,6 +816,20 @@ def test_other_responses_never_contain_teacher_contact_keys(client, make_user, m
             s.query(models.User).filter(models.User.id == str(t.id)).update(
                 {"full_name": "Secret Name", "school_name": "Secret School", "mobile": "+919876543210"})
         s.commit()
+    # S-006: a submitted assignment, so the per-test results and the sheet have real rows.
+    created = client.post(
+        "/test/create",
+        json={"class_id": str(c.id), "title": "Quiz", "subject_id": syllabus.maths.id,
+              "question_ids": [str(make_question().id)]},
+        headers=teacher.headers,
+    )
+    assert created.status_code == 201, created.text
+    test_id = created.json()["id"]
+    assigned = client.post("/test/assign", json={"test_id": test_id, "student_ids": [str(student.id)]},
+                           headers=teacher.headers)
+    assert assigned.status_code == 200, assigned.text
+    aid = assigned.json()["created"][0]["id"]
+    assert client.post(f"/test/submit/{aid}", json={"answers": {}}, headers=student.headers).status_code == 200
     responses = [
         client.get(f"/teacher/class/{c.id}/students", headers=teacher.headers),
         client.get(f"/teacher/class/{c.id}", headers=teacher.headers),
@@ -819,7 +837,8 @@ def test_other_responses_never_contain_teacher_contact_keys(client, make_user, m
         client.get("/student/classes", headers=student.headers),
         client.get("/test/student/tests", headers=student.headers),
         client.get(f"/test/class/{c.id}", headers=teacher.headers),
-        client.get("/test/results", headers=teacher.headers),
+        client.get(f"/test/{test_id}/results", headers=teacher.headers),
+        client.get(f"/test/assignments/{aid}/sheet", headers=teacher.headers),
     ]
     for r in responses:
         assert r.status_code == 200, r.text

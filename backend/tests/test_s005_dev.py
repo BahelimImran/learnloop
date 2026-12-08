@@ -418,7 +418,7 @@ def test_teacher_progress_and_summary_show_score(client, setup, teacher):
     (st,), (aid,) = s.students, s.assignments
     q = s.questions[1]
     _submit(client, st, aid, {q["id"]: q["correct_key"]})
-    rows = client.get(f"/test/results?test_id={s.test['id']}", headers=teacher.headers).json()
+    rows = client.get(f"/test/{s.test['id']}/results", headers=teacher.headers).json()["students"]
     assert [(r["status"], r["score"], r["total"]) for r in rows] == [("completed", 1, 2)]
     summary = client.get(f"/test/class/{s.room.id}", headers=teacher.headers).json()[0]
     assert summary["attempted_count"] == 1 and summary["average_score"] == 1.0

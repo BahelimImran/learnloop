@@ -998,6 +998,12 @@ label.option-row {
   color: var(--ink-soft);
 }
 
+/* ---------- Use case 19: track progress (TestDetail students table) ---------- */
+/* The badge already holds a readable label ("In progress"), so don't capitalise each word. */
+.status-label {
+  text-transform: none;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

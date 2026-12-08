@@ -473,12 +473,29 @@ class ResultOut(BaseModel):
     questions: list[ResultQuestionOut]
 
 
-class ProgressRow(BaseModel):
+# Use case 19: TRACK PROGRESS - one assigned student of a test (every status).
+# score/total/submitted_at are None until submitted.
+class StudentResultRow(BaseModel):
+    assignment_id: str
+    student_id: str
     student_email: str
-    test_title: str
     status: SubmissionStatus
     score: Optional[int] = None
     total: Optional[int] = None
+    submitted_at: Optional[datetime] = None
+
+
+# Use case 19: TRACK PROGRESS - GET /test/{test_id}/results. `test` has the same counts and
+# average as the class Tests list; students are ordered by email.
+class TestResultsOut(BaseModel):
+    test: TestSummaryOut
+    students: list[StudentResultRow]
+
+
+# Use case 19: TRACK PROGRESS - the teacher's view of one student's submitted sheet
+# (same fields as the student's own result, plus whose sheet it is).
+class TeacherSheetOut(ResultOut):
+    student_email: str
 
 
 # ---------------- Admin ----------------

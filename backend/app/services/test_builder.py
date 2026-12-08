@@ -141,19 +141,24 @@ def _question_out(tq: models.TestQuestion) -> schemas.TestQuestionOut:
     )
 
 
-def build_test_detail(db: Session, test: models.Test) -> schemas.TestDetailOut:
+def _one_summary_fields(db: Session, test: models.Test) -> dict:
+    """Summary fields of one test: the same numbers the class Tests list shows."""
     test_id = str(test.id)
     subject = db.get(models.Subject, test.subject_id)
     meta = _snapshot_meta(db, [test_id])[test_id]
     stats = _assignment_stats(db, [test_id]).get(test_id)
+    return _summary_fields(test, subject.name, meta, stats)
+
+
+def build_test_detail(db: Session, test: models.Test) -> schemas.TestDetailOut:
     questions = (
         db.query(models.TestQuestion)
-        .filter(models.TestQuestion.test_id == test_id)
+        .filter(models.TestQuestion.test_id == str(test.id))
         .order_by(models.TestQuestion.position)
         .all()
     )
     return schemas.TestDetailOut(
-        **_summary_fields(test, subject.name, meta, stats),
+        **_one_summary_fields(db, test),
         class_id=str(test.class_id),
         questions=[_question_out(tq) for tq in questions],
     )
@@ -162,6 +167,37 @@ def build_test_detail(db: Session, test: models.Test) -> schemas.TestDetailOut:
 # Use case 15/19: GET /test/{test_id}
 def get_test_detail(db: Session, test_id: uuid.UUID, teacher: models.User) -> schemas.TestDetailOut:
     return build_test_detail(db, get_owned_test(db, test_id, teacher))
+
+
+# ---------------------------------------------------------------------------
+# Use case 19: TRACK PROGRESS - GET /test/{test_id}/results
+# Test ownership (404) -> the test summary + every assignment (any status), by email.
+# ---------------------------------------------------------------------------
+def get_test_results(db: Session, test_id: uuid.UUID, teacher: models.User) -> schemas.TestResultsOut:
+    test = get_owned_test(db, test_id, teacher)
+    TA = models.TestAssignment
+    rows = (
+        db.query(TA, models.User.email)
+        .join(models.User, models.User.id == TA.student_id)
+        .filter(TA.test_id == test.id)
+        .order_by(models.User.email, TA.id)
+        .all()
+    )
+    return schemas.TestResultsOut(
+        test=schemas.TestSummaryOut(**_one_summary_fields(db, test)),
+        students=[
+            schemas.StudentResultRow(
+                assignment_id=str(a.id),
+                student_id=str(a.student_id),
+                student_email=email,
+                status=a.status,
+                score=a.score,
+                total=a.total,
+                submitted_at=a.submitted_at,
+            )
+            for a, email in rows
+        ],
+    )
 
 
 # ---------------------------------------------------------------------------

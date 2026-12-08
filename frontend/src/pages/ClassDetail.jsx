@@ -1,12 +1,15 @@
 // Use case 13: CREATE CLASS - class page header shows the class name and grade
 // Use case 15: CREATE TEST - Tests tab lists TestSummaryOut cards (open, delete when unlocked)
 // Use case 16: ASSIGN TEST - assign modal shows created / already assigned
+// Use case 19: TRACK PROGRESS - Tests cards show assigned / attempted / average; per-student
+// results live on the test page (TestDetail), so there's no separate Progress tab any more.
 import { useEffect, useId, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import api, { getErrorMessage } from "../api";
 import { formatDate } from "../utils/format";
 
 const UUID_RE = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/gi;
+const TABS = ["tests", "students"];
 
 export default function ClassDetail() {
   const { classId } = useParams();
@@ -15,13 +18,13 @@ export default function ClassDetail() {
   const assignTitleId = useId();
 
   // CreateTest / TestDetail send {tab, flash} in router state after a create or delete.
-  const [tab, setTab] = useState(location.state?.tab || "tests");
+  // An unknown tab (e.g. the removed "results") falls back to Tests.
+  const [tab, setTab] = useState(TABS.includes(location.state?.tab) ? location.state.tab : "tests");
   const [flash, setFlash] = useState(location.state?.flash || "");
 
   const [classInfo, setClassInfo] = useState(null);
   const [students, setStudents] = useState([]);
   const [tests, setTests] = useState([]);
-  const [results, setResults] = useState([]);
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
   const [loadError, setLoadError] = useState("");
@@ -60,14 +63,12 @@ export default function ClassDetail() {
       return;
     }
     try {
-      const [studentsRes, testsRes, resultsRes] = await Promise.all([
+      const [studentsRes, testsRes] = await Promise.all([
         api.get(`/teacher/class/${classId}/students`),
         api.get(`/test/class/${classId}`),
-        api.get(`/test/results`, { params: { class_id: classId } }),
       ]);
       setStudents(studentsRes.data);
       setTests(testsRes.data);
-      setResults(resultsRes.data);
     } catch (err) {
       setLoadError(getErrorMessage(err, "Couldn't load the students and tests for this class."));
     } finally {
@@ -80,7 +81,7 @@ export default function ClassDetail() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [classId]);
 
-  // Use case 15/16: reload the tests (and the progress list) quietly, without the page spinner (#25).
+  // Use case 15/16: reload the tests quietly, without the page spinner (#25).
   async function refreshTests() {
     try {
       const testsRes = await api.get(`/test/class/${classId}`);
@@ -88,12 +89,6 @@ export default function ClassDetail() {
       setTestsError("");
     } catch (err) {
       setTestsError(getErrorMessage(err, "Couldn't refresh the tests. Reload the page to see the latest counts."));
-    }
-    try {
-      const resultsRes = await api.get(`/test/results`, { params: { class_id: classId } });
-      setResults(resultsRes.data);
-    } catch {
-      // The Progress tab keeps its last list; the tests list above is what matters here.
     }
   }
 
@@ -242,9 +237,6 @@ export default function ClassDetail() {
         <button className="linklike" onClick={() => setTab("students")} style={{ fontWeight: tab === "students" ? 700 : 500 }}>
           Students
         </button>
-        <button className="linklike" onClick={() => setTab("results")} style={{ fontWeight: tab === "results" ? 700 : 500 }}>
-          Progress
-        </button>
       </div>
 
       {tab === "tests" && (
@@ -306,34 +298,6 @@ export default function ClassDetail() {
                 {students.map((s) => (
                   <tr key={s.id}>
                     <td>{s.email}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-        </div>
-      )}
-
-      {tab === "results" && (
-        <div className="card">
-          {results.length === 0 && <p className="text-muted">No assignments yet for this class.</p>}
-          {results.length > 0 && (
-            <table className="data-table">
-              <thead>
-                <tr>
-                  <th>Student</th>
-                  <th>Test</th>
-                  <th>Status</th>
-                </tr>
-              </thead>
-              <tbody>
-                {results.map((r, i) => (
-                  <tr key={i}>
-                    <td>{r.student_email}</td>
-                    <td>{r.test_title}</td>
-                    <td>
-                      <span className={`status-badge status-${r.status}`}>{r.status.replace("_", " ")}</span>
-                    </td>
                   </tr>
                 ))}
               </tbody>
